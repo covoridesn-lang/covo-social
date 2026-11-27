@@ -4,7 +4,7 @@ This file is the source of truth for the weekly automated posting run. Read it i
 
 ## Where things go
 - Pages: Facebook **CoVo**, Instagram **@covoride**, TikTok **@covoride**, all through Metricool (brand "CoVo", blogId `8405875`).
-- One post per day at **10:00 Africa/Dakar** (best slot measured by Metricool). Same image + caption on all three networks.
+- One post per day, default **10:00 Africa/Dakar**; adjusted each week from Metricool best times (see below). Same image + caption on all three networks.
 - Images are 1080×1350 PNG, rendered with `python3 tools/render.py posts/<file>.json images`, committed to `main`, then referenced as
   `https://raw.githubusercontent.com/covoridesn-lang/covo-social/main/images/<id>.png`.
 - Week files live in `posts/YYYY-MM-DD_week.json` (date = first day of the week covered). Check existing week files so topics, headlines and captions are not repeated from the previous 2 weeks.
@@ -33,6 +33,16 @@ This file is the source of truth for the weekly automated posting run. Read it i
 - Always the original COVO logo (assets/logo_white.png, applied by the template). Keep the brand palette from the template; don't restyle.
 - Images: no prices other than the confirmed one, no discount percentages, no URL except the small covoride.com / partners / business footer the template provides.
 
+## Best times and analytics (every weekly run)
+- Before scheduling, call getBestTimeToPostByNetwork (Africa/Dakar) for the target week for facebook, instagram and tiktok. For each day, pick the hour with the highest combined score: Facebook counts double (biggest audience); ignore a network whose values are all 0. If no hour beats 10:00 by more than 10 %, keep 10:00. Never schedule between 22:00 and 07:00 Dakar.
+- Pull last week's results with getAnalyticsDataByMetrics:
+  - Facebook posts: FBPO02, FBPO03, FBPO12, FBPO13, FBPO08, FBPO14, FBPO23, FBPO10
+  - Facebook account: FBEV17, FBEV47, FBEV48
+  - Instagram: IGEV01, IGEV05, IGEV06 (look up post-level IG fields with getAnalyticsAvailableMetrics network=instagram connector=posts)
+  - TikTok: TKPO02, TKPO05, TKPO07, TKPO08, TKPO09, TKPO10, TKPO11, and TKEV07 for followers
+- Save a short report in `reports/YYYY-MM-DD_week.md`: followers per network and their change, each post's reach and interactions, best and worst post, and the times used.
+- Use the results: lean the next week toward the themes and formats that got the most reach and clicks; drop angles that underperform twice in a row. Baseline: `reports/2026-11-27_baseline.md`. Earning opportunities for drivers and real community stories did 4–5× better than generic app presentations.
+
 ## After scheduling
-- Call Metricool getScheduledPosts for the week and check 7 posts × 3 networks are there at 10:00 Dakar.
+- Call Metricool getScheduledPosts for the week and check 7 posts × 3 networks are there at the chosen times.
 - If Metricool rejects a network (e.g. TikTok), still schedule the others and report the error.
