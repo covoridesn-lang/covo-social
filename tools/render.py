@@ -1,4 +1,4 @@
-"""Render COVO social posts (1080x1350 PNG) from a week JSON file.
+"""Render COVO social posts (1080x1350 JPEG) from a week JSON file.
 
 Usage (from the repo root):  python3 tools/render.py posts/<week>.json images
 Each post in the JSON needs: id, date, tag, headline, sub, visual, text
@@ -120,7 +120,8 @@ def main(src, outdir):
         b = pw.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": 1350})
         for p in posts:
             pg.set_content(page(p)); pg.wait_for_timeout(250)
-            f = out / f'{p["id"]}.png'; pg.screenshot(path=str(f)); print(f)
+            f = out / f'{p["id"]}.jpg'  # JPEG: TikTok photo posts reject PNG
+            pg.screenshot(path=str(f), type="jpeg", quality=92); print(f)
         b.close()
 
 if __name__ == "__main__":
