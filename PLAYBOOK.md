@@ -4,7 +4,7 @@ This file is the source of truth for the weekly automated posting run. Read it i
 
 ## Where things go
 - Pages: Facebook **CoVo**, Instagram **@covoride**, TikTok **@covoride**, all through Metricool (brand "CoVo", blogId `8405875`).
-- One post per day, default **10:00 Africa/Dakar**; adjusted each week from Metricool best times (see below). Same image + caption on all three networks.
+- Each day = **two Metricool posts at the same time, same caption**: (1) Facebook + Instagram with the 1080×1350 JPEG image; (2) **TikTok only, with the 9:16 animated MP4 video** (owner's choice, Dec 2026: TikTok gets videos, not photos). Never send images to TikTok.
 - Images are 1080×1350 JPEG (TikTok rejects PNG), rendered with `python3 tools/render.py posts/<file>.json images`, committed to `main`, then referenced as
   `https://raw.githubusercontent.com/covoridesn-lang/covo-social/main/images/<id>.jpg`.
 - Week files live in `posts/YYYY-MM-DD_week.json` (date = first day of the week covered). Check existing week files so topics, headlines and captions are not repeated from the previous 2 weeks.
@@ -26,6 +26,12 @@ This file is the source of truth for the weekly automated posting run. Read it i
 - Driver/livreur partners: no balance required to receive rides; ride price shown before accepting; earn more on every ride. Driver app is called **CoVo Pro** (never use "pro" in client-facing posts). Sign-up: https://partners.covoride.com
 - Business clients (online sellers): https://business.covoride.com — they leave their number and COVO calls them back.
 - Client download link: www.covoride.com
+
+## TikTok videos
+- Render with `python3 tools/render.py posts/<file>.json images --video`: it writes `images/<id>.jpg` and `videos/<id>.mp4` (1080×1920, 9 s, 30 fps, animated scene, synthesized royalty-free music from `tools/music.py`, content kept inside TikTok's safe zones).
+- Check 3 frames of each MP4 (≈0.5 s, 2.5 s, 6 s) with ffmpeg + Read: headline readable, nothing clipped, final frame shows the CTA.
+- TikTok post: providers [{"network":"tiktok"}], media `https://raw.githubusercontent.com/covoridesn-lang/covo-social/main/videos/<id>.mp4`, tiktokData {"privacyOption":"PUBLIC_TO_EVERYONE","title":"<headline as plain text>","autoAddMusic":false}.
+- Owner-supplied videos (e.g. event recaps) go to Facebook + Instagram as REEL and to TikTok as video, after checking them for prices / payment-method mentions.
 
 ## Creative template (v2, Dec 2026)
 - Every image has an illustrated scene, picked automatically from the post's tag/visual (or forced with `"scene"`):
