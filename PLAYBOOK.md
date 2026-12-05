@@ -16,7 +16,7 @@ This file is the source of truth for the weekly automated posting run. Read it i
 - Seasonal angle Dec 2026–early Jan 2027: fêtes de fin d'année, "Rentrez chez vous en toute confiance" for intercity covoiturage.
 
 ## Facts (only use these; never invent prices, numbers, offers or claims)
-- Covoiturage Dakar ⇄ Saint-Louis: **10 000 FCFA la place**. No other route prices are confirmed — don't quote prices for other routes.
+- Prices: **never mention any price or amount** (FCFA, per seat, per ride, "à partir de"…) in captions or on images. Prices are set by COVO's partners (drivers, livreurs). Talking about the price being *shown before booking/accepting* is fine; giving a figure is not. The -10 % MYFIRST discount is allowed (caption only).
 - Corridors: Dakar, Thiès, Saint-Louis, Kaolack (also Mbour for recruitment).
 - Taxi vehicle types: Luxe, ComfortX, 4x4, Berline, Van. Price is shown before booking.
 - Livraison: a COVO livreur picks up and delivers, live tracking in the app. COVO does **not** collect cash on delivery for merchants — never offer or imply it.
@@ -29,7 +29,7 @@ This file is the source of truth for the weekly automated posting run. Read it i
 
 ## Creative template (v2, Dec 2026)
 - Every image has an illustrated scene, picked automatically from the post's tag/visual (or forced with `"scene"`):
-  `map` (covoiturage: Senegal map + route; visual kind "route" with from/to/price, or "cities" with items),
+  `map` (covoiturage: Senegal map + route; visual kind "route" with from/to, or "cities" with items),
   `taxi` (phone mockup of the vehicle choice screen), `delivery` / `gift` (3D parcel + live tracking card),
   `driver` (CoVo Pro phone with a "Nouvelle course" card), `business` (order dashboard for online sellers),
   `pmr`, `list` (fallback). See the docstring at the top of `tools/render.py`.
@@ -41,7 +41,7 @@ This file is the source of truth for the weekly automated posting run. Read it i
 - French, written natively and idiomatically (never translated from English). Warm, clear, confident; short paragraphs; 1–3 emojis; 3–5 hashtags always including #COVO and #Sénégal.
 - Caption ≤ 600 characters. Image headline ≤ ~40 characters on 2 lines with the second line wrapped in `<em>` (accent colour); sub ≤ 140 characters.
 - Always the original COVO logo (assets/logo_white.png, applied by the template). Keep the brand palette from the template; don't restyle.
-- Images: no prices other than the confirmed one, no discount percentages, no URL except the small covoride.com / partners / business footer the template provides.
+- Images: no prices, no discount percentages, no URL except the small covoride.com / partners / business footer the template provides.
 
 ## Best times and analytics (every weekly run)
 - Before scheduling, call getBestTimeToPostByNetwork (Africa/Dakar) for the target week for facebook, instagram and tiktok. For each day, pick the hour with the highest combined score: Facebook counts double (biggest audience); ignore a network whose values are all 0. If no hour beats 10:00 by more than 10 %, keep 10:00. Never schedule between 22:00 and 07:00 Dakar.

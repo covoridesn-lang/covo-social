@@ -4,8 +4,8 @@ Usage (from the repo root):  python3 tools/render.py posts/<week>.json images
 
 Each post needs: id, date, tag, headline, sub, visual, text (optional: cta, footnote, scene).
 The illustrated scene is chosen from "scene" if given, otherwise from the tag/visual:
-  map        covoiturage / fêtes: Senegal map with the route, car marker and optional price ticket
-             visual: {"kind":"route","from":"Dakar","to":"Saint-Louis","price":"10 000 FCFA","unit":"/ place"}
+  map        covoiturage / fêtes: Senegal map with the route and car marker
+             visual: {"kind":"route","from":"Dakar","to":"Saint-Louis"}
              or      {"kind":"cities","items":["Dakar","Thiès","Saint-Louis","Kaolack"]}
   taxi       phone mockup of the taxi booking screen (5 vehicle types) + floating badges
   delivery   3D parcel + live tracking card; visual.items (3) become the tracking steps
@@ -15,7 +15,7 @@ The illustrated scene is chosen from "scene" if given, otherwise from the tag/vi
   pmr        accessibility scene with floating badges
   list       glass list (fallback)
 visual.items (up to 3 short lines) are used as floating badges / steps.
-Never put invented prices or numbers in a scene; the only price allowed is the one in visual.price.
+Never put prices or amounts in a scene: prices are set by COVO's partners.
 """
 import base64, json, sys, pathlib
 from playwright.sync_api import sync_playwright
@@ -123,11 +123,8 @@ def scene_map(v):
     if v.get("kind") == "route":
         a, b = v["from"], v["to"]
         html = senegal_map([a, b], (a, b), ox=150, oy=-10)
-        if v.get("price"):
-            html += (f'<div class="ticket" style="right:0;bottom:30px"><div class="tl">Covoiturage · {a} → {b}</div>'
-                     f'<div class="tp"><b>{v["price"]}</b><small>{v.get("unit","")}</small></div><div class="tear"></div></div>')
-        else:
-            html += badge("Conducteurs vérifiés", 0, 420, 360)
+        # No prices on images: prices are set by COVO's partners (owner's rule, Dec 2026).
+        html += badge("Conducteurs vérifiés", 0, 420, 360)
         return html
     cities = [c for c in v.get("items", []) if c in CITIES] or ["Dakar", "Thiès", "Saint-Louis", "Kaolack"]
     far = max(cities, key=lambda c: (CITIES[c][0] - CITIES["Dakar"][0]) ** 2 + (CITIES[c][1] - CITIES["Dakar"][1]) ** 2)
