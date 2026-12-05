@@ -4,6 +4,7 @@ This file is the source of truth for the weekly automated posting run. Read it i
 
 ## Where things go
 - Pages: Facebook **CoVo**, Instagram **@covoride**, TikTok **@covoride**, all through Metricool (brand "CoVo", blogId `8405875`).
+- One post per day, default **10:00 Africa/Dakar**; adjusted each week from Metricool best times (see below).
 - Each day = **two Metricool posts at the same time, same caption**: (1) Facebook + Instagram with the 1080×1350 JPEG image; (2) **TikTok only, with the 9:16 animated MP4 video** (owner's choice, Dec 2026: TikTok gets videos, not photos). Never send images to TikTok.
 - Images are 1080×1350 JPEG (TikTok rejects PNG), rendered with `python3 tools/render.py posts/<file>.json images`, committed to `main`, then referenced as
   `https://raw.githubusercontent.com/covoridesn-lang/covo-social/main/images/<id>.jpg`.
