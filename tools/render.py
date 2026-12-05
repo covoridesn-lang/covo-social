@@ -110,7 +110,7 @@ def page(p):
  <p class="sub">{p["sub"]}</p>
  <div class="mid">{visual(p["visual"])}</div>
  <div class="foot"><span class="cta">{p.get("cta","Téléchargez l'app COVO")}</span>
-  <span class="pay">{p.get("footnote","Paiement <b>Wave</b> · <b>Orange Money</b><br>covoride.com")}</span></div>
+  <span class="pay">{p.get("footnote","Réservez sur<br><b>covoride.com</b>")}</span></div>
 </div></body></html>"""
 
 def main(src, outdir):

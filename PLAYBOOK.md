@@ -21,7 +21,7 @@ This file is the source of truth for the weekly automated posting run. Read it i
 - Taxi vehicle types: Luxe, ComfortX, 4x4, Berline, Van. Price is shown before booking.
 - Livraison: a COVO livreur picks up and delivers, live tracking in the app. COVO does **not** collect cash on delivery for merchants — never offer or imply it.
 - Promo: code **MYFIRST** = -10 % on the first order. Mention the 10 % and the code in the caption only, never on the image.
-- Payments: Wave and Orange Money.
+- Payment methods: do **not** mention Wave, Orange Money or any payment method in captions or on images (owner's instruction, Dec 2026).
 - Do **not** mention the 90-day commission-free offer (retired).
 - Driver/livreur partners: no balance required to receive rides; ride price shown before accepting; earn more on every ride. Driver app is called **CoVo Pro** (never use "pro" in client-facing posts). Sign-up: https://partners.covoride.com
 - Business clients (online sellers): https://business.covoride.com — they leave their number and COVO calls them back.
