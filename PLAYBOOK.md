@@ -27,6 +27,16 @@ This file is the source of truth for the weekly automated posting run. Read it i
 - Business clients (online sellers): https://business.covoride.com — they leave their number and COVO calls them back.
 - Client download link: www.covoride.com
 
+## Creative template (v2, Dec 2026)
+- Every image has an illustrated scene, picked automatically from the post's tag/visual (or forced with `"scene"`):
+  `map` (covoiturage: Senegal map + route; visual kind "route" with from/to/price, or "cities" with items),
+  `taxi` (phone mockup of the vehicle choice screen), `delivery` / `gift` (3D parcel + live tracking card),
+  `driver` (CoVo Pro phone with a "Nouvelle course" card), `business` (order dashboard for online sellers),
+  `pmr`, `list` (fallback). See the docstring at the top of `tools/render.py`.
+- `visual.items`: 2–3 short lines (≤ 40 characters each) used as floating badges or tracking steps. Keep them factual.
+- Vary scenes across the week: no more than 2 posts with the same scene.
+- If you change an already-scheduled image, render it under a new id (e.g. suffix `-v2`) so Metricool fetches the new file.
+
 ## Writing rules
 - French, written natively and idiomatically (never translated from English). Warm, clear, confident; short paragraphs; 1–3 emojis; 3–5 hashtags always including #COVO and #Sénégal.
 - Caption ≤ 600 characters. Image headline ≤ ~40 characters on 2 lines with the second line wrapped in `<em>` (accent colour); sub ≤ 140 characters.
