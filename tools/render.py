@@ -98,20 +98,20 @@ def senegal_map(active, route=None, ox=0, oy=0):
         cx, cy = mx + dy * 0.28, my - dx * 0.28
         d = f"M{a[0]:.1f} {a[1]:.1f} Q{cx:.1f} {cy:.1f} {b[0]:.1f} {b[1]:.1f}"
         svg.append(f'<path d="{d}" stroke="{MINT}" stroke-opacity=".25" stroke-width="22" fill="none" stroke-linecap="round" filter="url(#blur)"/>')
-        svg.append(f'<path d="{d}" stroke="url(#routeg)" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="2 16"/>')
-        svg.append(f'<path d="{d}" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".9"/>')
+        svg.append(f'<path d="{d}" stroke="url(#routeg)" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="2 16" class="route-glow"/>')
+        svg.append(f'<path d="{d}" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".9" pathLength="1" class="route-draw"/>')
         # car marker at the curve midpoint
         qx, qy = 0.25 * a[0] + 0.5 * cx + 0.25 * b[0], 0.25 * a[1] + 0.5 * cy + 0.25 * b[1]
-        svg.append(f'<g transform="translate({qx-34:.0f},{qy-34:.0f})"><circle cx="34" cy="34" r="34" fill="{MINT}"/>'
+        svg.append(f'<g class="car"><g transform="translate({qx-34:.0f},{qy-34:.0f})"><circle cx="34" cy="34" r="34" fill="{MINT}"/>'
                    f'<circle cx="34" cy="34" r="46" fill="none" stroke="{MINT}" stroke-opacity=".35" stroke-width="4"/>'
-                   f'<g transform="translate(10,10) scale(.6)"><g fill="none" stroke="{NAVY}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">{ICONS["car"]}</g></g></g>')
+                   f'<g transform="translate(10,10) scale(.6)"><g fill="none" stroke="{NAVY}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">{ICONS["car"]}</g></g></g></g>')
     for name in active:
         x, y = P(*CITIES[name], ox, oy)
-        svg.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="26" fill="{MINT}" opacity=".18"/>'
+        svg.append(f'<g class="pin"><circle cx="{x:.1f}" cy="{y:.1f}" r="26" fill="{MINT}" opacity=".18"/>'
                    f'<circle cx="{x:.1f}" cy="{y:.1f}" r="12" fill="{MINT}" stroke="#fff" stroke-width="4"/>')
         left = LABEL_SIDE.get(name) == "left"
         tx = x - 26 if left else x + 26
-        svg.append(f'<text x="{tx:.0f}" y="{y+12:.0f}" text-anchor="{"end" if left else "start"}" class="city">{name}</text>')
+        svg.append(f'<text x="{tx:.0f}" y="{y+12:.0f}" text-anchor="{"end" if left else "start"}" class="city">{name}</text></g>')
     defs = f'''<defs>
       <linearGradient id="land" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16406a"/><stop offset="1" stop-color="#0f5c68"/></linearGradient>
       <linearGradient id="routeg" x1="0" x2="1"><stop offset="0" stop-color="{MINT}"/><stop offset="1" stop-color="#fff"/></linearGradient>
@@ -133,7 +133,7 @@ def scene_map(v):
 
 # ---------------------------------------------------------------- phone mockups
 def phone(screen, x, y, rot=-6, w=360, h=650):
-    return (f'<div class="phone" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;transform:rotate({rot}deg)">'
+    return (f'<div class="phone" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;--r:{rot}deg;transform:rotate({rot}deg)">'
             f'<div class="notch"></div><div class="screen">{screen}</div></div>')
 
 def mini_map(h=250, label_a="Départ", label_b="Arrivée"):
@@ -216,7 +216,7 @@ def scene_delivery(v, gift=False):
     steps = (v.get("items") or ["Colis récupéré", "En route vers votre destinataire", "Livré"])[:3]
     while len(steps) < 3:
         steps.append(["Colis récupéré", "En route", "Livré"][len(steps)])
-    return (f'<div class="halo" style="left:-40px;top:40px"></div><div style="position:absolute;left:-10px;top:60px">{iso_box(gift, 1.25)}</div>'
+    return (f'<div class="halo" style="left:-40px;top:40px"></div><div class="floaty" style="position:absolute;left:-10px;top:60px">{iso_box(gift, 1.25)}</div>'
             + tracking_card(steps, 430, 70, 482))
 
 def scene_business(v):
@@ -368,15 +368,55 @@ h1 em{{font-style:normal;background:linear-gradient(90deg,{MINT},#b5fff0);-webki
 .lic{{flex:none;width:76px;height:76px;border-radius:22px;background:linear-gradient(135deg,{MINT},{TEAL});display:flex;align-items:center;justify-content:center}}
 """
 
+
+VIDEO_CSS = """
+body.video{height:1920px}
+body.video .wrap{padding:190px 150px 400px 84px}
+body.video h1{font-size:84px}
+@keyframes up{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}70%{opacity:1;transform:scale(1.06)}100%{opacity:1;transform:scale(1)}}
+@keyframes slide{from{opacity:0;transform:translateX(300px) rotate(var(--r))}to{opacity:1;transform:rotate(var(--r))}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes glow{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes drift{from{transform:rotate(-24deg) translateX(-260px)}to{transform:rotate(-24deg) translateX(260px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+body.video .top{animation:fade .6s both}
+body.video h1{animation:up .8s .3s both}
+body.video .sub{animation:up .8s .7s both}
+body.video .mapsvg{animation:fade .8s 1.0s both}
+body.video .route-draw{stroke-dasharray:1;animation:draw 1.4s 1.7s both ease-in-out}
+body.video .route-glow{animation:fade .6s 2.9s both}
+body.video .car{animation:fade .4s 3.0s both}
+body.video .pin{animation:fade .5s both}
+body.video .phone{animation:slide 1s 1.0s both cubic-bezier(.2,.8,.2,1)}
+body.video .track,body.video .dash,body.video .ticket,body.video .glist,body.video .bigicon{animation:up .9s 1.1s both}
+body.video .st,body.video .orow,body.video .vrow,body.video .lrow{animation:up .5s both}
+body.video .badge{animation:pop .6s both}
+body.video .floaty{animation:up .8s 1.0s both,float 3s 2s ease-in-out infinite}
+body.video .halo{animation:glow 3s ease-in-out infinite}
+body.video .foot{animation:up .8s 3.6s both}
+body.video .cta{animation:pulse 1.6s 4.6s ease-in-out infinite}
+body.video .rings{animation:spin 80s linear infinite}
+body.video .beam{animation:drift 9s linear both}
+"""
+
+STAGGER_JS = """
+const stg=(sel,start,step)=>document.querySelectorAll(sel).forEach((e,i)=>e.style.animationDelay=(start+step*i)+'s');
+stg('.pin',1.3,.25);stg('.badge',2.2,.45);stg('.st',1.9,.5);stg('.orow',1.8,.3);stg('.vrow',1.9,.15);stg('.lrow',1.4,.4);
+"""
+
 def nb(s):
     # French typography: keep ':' '?' '!' ';' attached to the previous word
     for c in ":?!;":
         s = s.replace(" " + c, "&nbsp;" + c)
     return s
 
-def page(p):
+def page(p, video=False):
     p = {**p, "headline": nb(p["headline"]), "sub": nb(p["sub"])}
-    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}{VIDEO_CSS if video else ""}</style></head><body class="{"video" if video else ""}">
 <div class="beam"></div><div class="rings"></div><div class="grain"></div>
 <div class="wrap">
  <div class="top"><img src="data:image/png;base64,{LOGO}"><span class="tag">{p["tag"]}</span></div>
@@ -387,19 +427,44 @@ def page(p):
   <span class="pay">{p.get("footnote","Réservez sur<br><b>covoride.com</b>")}</span></div>
 </div><script>
 const m=document.querySelector('.mid'),st=document.querySelector('.stage');
-const k=Math.min(1,(m.clientHeight-10)/st.offsetHeight);st.style.transform='scale('+k+')';
-</script></body></html>"""
+const k=Math.min(1,(m.clientHeight-10)/st.offsetHeight,m.clientWidth/st.offsetWidth);st.style.transform='scale('+k+')';
+{STAGGER_JS if video else ""}</script></body></html>"""
 
-def main(src, outdir):
+FPS, DURATION = 30, 9.0
+
+def render_video(pg, p, out):
+    """9:16 animated MP4 for TikTok: deterministic frames (animations seeked, not played) + synthesized music."""
+    import subprocess, tempfile
+    sys.path.insert(0, str(ROOT / "tools"))
+    from music import make_track
+    pg = pg.context.browser.new_page(); pg.set_viewport_size({"width": 1080, "height": 1920})
+    pg.set_content(page(p, video=True)); pg.wait_for_timeout(400)
+    with tempfile.TemporaryDirectory() as tmp:
+        n = int(FPS * DURATION)
+        for i in range(n):
+            pg.evaluate("t => document.getAnimations().forEach(a => { a.pause(); a.currentTime = t; })", i * 1000 / FPS)
+            pg.screenshot(path=f"{tmp}/{i:04d}.jpg", type="jpeg", quality=90)
+        wav = f"{tmp}/music.wav"; make_track(wav, DURATION, seed=sum(map(ord, p["id"])))
+        f = out / f'{p["id"]}.mp4'
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", f"{tmp}/%04d.jpg", "-i", wav,
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(f)], check=True)
+    pg.close(); print(f)
+
+def main(src, outdir, video=False):
     posts = json.loads(pathlib.Path(src).read_text())
     out = pathlib.Path(outdir); out.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as pw:
         b = pw.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": 1350})
         for p in posts:
+            pg.set_viewport_size({"width": 1080, "height": 1350})
             pg.set_content(page(p)); pg.wait_for_timeout(300)
             f = out / f'{p["id"]}.jpg'  # JPEG: TikTok photo posts reject PNG
             pg.screenshot(path=str(f), type="jpeg", quality=92); print(f)
+            if video:
+                render_video(pg, p, pathlib.Path(str(out).replace("images", "videos")) if "images" in str(out) else out)
         b.close()
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    # python3 tools/render.py posts/<week>.json images [--video]   (videos go to videos/ when outdir is images/)
+    main(sys.argv[1], sys.argv[2], video="--video" in sys.argv)
