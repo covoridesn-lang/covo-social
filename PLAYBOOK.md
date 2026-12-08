@@ -5,7 +5,8 @@ This file is the source of truth for the weekly automated posting run. Read it i
 ## Where things go
 - Pages: Facebook **CoVo**, Instagram **@covoride**, TikTok **@covoride**, all through Metricool (brand "CoVo", blogId `8405875`).
 - One post per day, default **10:00 Africa/Dakar**; adjusted each week from Metricool best times (see below).
-- Each day = **two Metricool posts at the same time, same caption**: (1) Facebook + Instagram with the 1080×1350 JPEG image; (2) **TikTok only, with the 9:16 animated MP4 video** (owner's choice, Dec 2026: TikTok gets videos, not photos). Never send images to TikTok.
+- Each day = **two Metricool posts at the same time, same caption**: (1) Facebook + Instagram; (2) **TikTok only, always the 9:16 animated MP4 video** (never images on TikTok).
+- Facebook + Instagram **alternate day by day between the static image and the video** (owner's choice, Dec 2026): image day → 1080×1350 JPEG, facebookData/instagramData type "POST"; video day → the same day's MP4 posted as a Reel, facebookData {"type":"REEL"}, instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":false}. Continue the alternation from the last Facebook post of the previous week (if it was a video, start with an image, and vice versa). That gives 3–4 Reels a week. If the analytics show one format clearly winning on reach for 2 weeks in a row, it may take 5 of the 7 days, but keep both formats every week.
 - Images are 1080×1350 JPEG (TikTok rejects PNG), rendered with `python3 tools/render.py posts/<file>.json images`, committed to `main`, then referenced as
   `https://raw.githubusercontent.com/covoridesn-lang/covo-social/main/images/<id>.jpg`.
 - Week files live in `posts/YYYY-MM-DD_week.json` (date = first day of the week covered). Check existing week files so topics, headlines and captions are not repeated from the previous 2 weeks.
