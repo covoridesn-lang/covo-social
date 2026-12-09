@@ -1,0 +1,12 @@
+{
+ "audience": "client",
+ "music_seed": 18,
+ "title": "Le cadeau est prêt. Le livreur aussi.",
+ "scenes": [
+  {"type": "text", "bg": "dark", "kicker": "Fêtes de fin d'année", "title": "Le cadeau est prêt…<br><em>mais comment l'envoyer ?</em>", "icon": "box", "note": "Ta famille est à l'autre bout de Dakar.", "dur": 3.4},
+  {"type": "text", "bg": "dark", "kicker": "Avant", "title": "Chercher un livreur,<br><em>appeler, attendre…</em>", "icon": "clock", "dur": 2.8},
+  {"type": "app", "clip": "livraison_commander", "kicker": "Maintenant", "title": "Sur CoVo, en <em>quelques clics</em>"},
+  {"type": "text", "bg": "brand", "title": "Moto ou voiture :<br><em>CoVo s'en charge.</em>", "icon": "moto", "note": "Tu suis ta livraison en direct dans l'app.", "dur": 3.0},
+  {"type": "end", "line1": "Ta 1re livraison ?", "line2": "Code MYFIRST"}
+ ]
+}
