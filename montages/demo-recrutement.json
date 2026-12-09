@@ -1,0 +1,10 @@
+{
+ "shots": [
+  {"src": "videos/2026-12-05_presentation-covo.mp4", "start": 5.6, "dur": 2.4, "line1": "TU AS UNE VOITURE ?", "line2": "FAIS-LA ROULER", "pos": "top"},
+  {"src": "videos/2026-12-05_presentation-covo.mp4", "start": 3.0, "dur": 2.2, "line1": "AUCUN SOLDE EXIGÉ", "line2": "POUR RECEVOIR DES COURSES", "pos": "top"},
+  {"src": "videos/2026-12-05_presentation-covo.mp4", "start": 22.0, "dur": 2.2, "line1": "LE PRIX DE LA COURSE", "line2": "AFFICHÉ AVANT D'ACCEPTER", "pos": "top"},
+  {"src": "videos/2026-12-05_presentation-covo.mp4", "start": 31.2, "dur": 1.8, "line1": "REJOINS", "line2": "L'ÉQUIPE COVO", "pos": "top"}
+ ],
+ "end": {"title": "Chauffeurs,<br>livreurs :<br>rejoignez COVO", "cta": "Téléchargez CoVo Pro", "url": "partners.covoride.com", "dur": 3.0},
+ "music_seed": 11
+}
