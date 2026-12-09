@@ -5,8 +5,8 @@ This file is the source of truth for the weekly automated posting run. Read it i
 ## Where things go
 - Pages: Facebook **CoVo**, Instagram **@covoride**, TikTok **@covoride**, all through Metricool (brand "CoVo", blogId `8405875`).
 - One post per day, default **10:00 Africa/Dakar**; adjusted each week from Metricool best times (see below).
-- Each day = **two Metricool posts at the same time, same caption**: (1) Facebook + Instagram; (2) **TikTok only, always the 9:16 animated MP4 video** (never images on TikTok).
-- Facebook + Instagram **alternate day by day between the static image and the video** (owner's choice, Dec 2026): image day → 1080×1350 JPEG, facebookData/instagramData type "POST"; video day → the same day's MP4 posted as a Reel, facebookData {"type":"REEL"}, instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":false}. Continue the alternation from the last Facebook post of the previous week (if it was a video, start with an image, and vice versa). That gives 3–4 Reels a week. If the analytics show one format clearly winning on reach for 2 weeks in a row, it may take 5 of the 7 days, but keep both formats every week.
+- Each day = **two Metricool posts at the same time, same caption**: (1) Facebook + Instagram; (2) **TikTok only, always the day's story video** (never images on TikTok).
+- Facebook + Instagram **alternate day by day between the static image and the video** (owner's choice, Dec 2026): image day → 1080×1350 JPEG, facebookData/instagramData type "POST"; video day → the day's story video posted as a Reel, facebookData {"type":"REEL"}, instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":false}. Continue the alternation from the last Facebook post of the previous week (if it was a video, start with an image, and vice versa). That gives 3–4 Reels a week. If the analytics show one format clearly winning on reach for 2 weeks in a row, it may take 5 of the 7 days, but keep both formats every week.
 - Images are 1080×1350 JPEG (TikTok rejects PNG), rendered with `python3 tools/render.py posts/<file>.json images`, committed to `main`, then referenced as
   `https://raw.githubusercontent.com/covoridesn-lang/covo-social/main/images/<id>.jpg`.
 - Week files live in `posts/YYYY-MM-DD_week.json` (date = first day of the week covered). Check existing week files so topics, headlines and captions are not repeated from the previous 2 weeks.
@@ -29,11 +29,17 @@ This file is the source of truth for the weekly automated posting run. Read it i
 - Business clients (online sellers): https://business.covoride.com — they leave their number and COVO calls them back.
 - Client download link: www.covoride.com
 
-## TikTok videos
-- Render with `python3 tools/render.py posts/<file>.json images --video`: it writes `images/<id>.jpg` and `videos/<id>.mp4` (1080×1920, 9 s, 30 fps, animated scene, synthesized royalty-free music from `tools/music.py`, content kept inside TikTok's safe zones).
-- Check 3 frames of each MP4 (≈0.5 s, 2.5 s, 6 s) with ffmpeg + Read: headline readable, nothing clipped, final frame shows the CTA.
-- TikTok post: providers [{"network":"tiktok"}], media `https://raw.githubusercontent.com/covoridesn-lang/covo-social/main/videos/<id>.mp4`, tiktokData {"privacyOption":"PUBLIC_TO_EVERYONE","title":"<headline as plain text>","autoAddMusic":false}.
+## Videos: the "story" house style (owner's choice, Dec 2026)
+- All videos (TikTok every day, Facebook/Instagram Reels on video days) use the **story style** of the owner's brand videos in `videos/brand/`:
+  hook text on dark navy (kicker pill + question) → tension / "avant" beat → **real app recording** with a short header ("Sur CoVo, en quelques clics") → benefit line on the blue-teal gradient → end card (original logo, tagline white + mint, white CTA pill, "Disponible sur Android et iOS" / "Application CoVo Pro · Android et iOS").
+  Voice: direct "tu", short punchy lines, ≤ 3 lines per scene. 14–25 s. Watch 2–3 of the brand videos' frame sheets before writing new ones.
+- Write one spec per day in `stories/<id>.json` and render with `python3 tools/story.py stories/<id>.json videos/<id>.mp4` (spec format and icon list in the docstring at the top of `tools/story.py`).
+- App scenes must use the real recordings listed in `CLIPS` in `tools/story.py` (covoiturage_reserver, livraison_commander, taxi_reserver, livreur_app, chauffeur_course, voyage_creer, voyage_bagages). Rotate clips; don't reuse the same clip two days in a row. Never cut in the app's payment screens.
+- Client videos (audience "client"): covoiturage, taxi, livraison; end card "Télécharge CoVo". Partner videos (audience "partner"): chauffeurs, livreurs, voyageurs; end card "Télécharge l'app et inscris-toi".
+- Check 4 frames of every video (hook, app scene, benefit, end card) with ffmpeg + Read: text fits, nothing clipped, no prices, no payment methods.
+- When the owner sends new brand videos, add them to `videos/brand/`, schedule them first (they take priority over generated content), and add any new app recordings to `CLIPS`.
 - Owner-supplied videos (e.g. event recaps) go to Facebook + Instagram as REEL and to TikTok as video, after checking them for prices / payment-method mentions.
+- Fallback only: `python3 tools/render.py posts/<file>.json images --video` (older 9 s animated template).
 
 ## Creative template (v2, Dec 2026)
 - Every image has an illustrated scene, picked automatically from the post's tag/visual (or forced with `"scene"`):
