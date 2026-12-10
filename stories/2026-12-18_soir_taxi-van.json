@@ -1,0 +1,38 @@
+{
+ "audience": "client",
+ "format": "reel",
+ "music_seed": 27,
+ "title": "Galères de Dakar, épisode 3 : la sortie à plusieurs",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "kicker": "Galères de Dakar · Ép. 3",
+   "title": "Vendredi soir, vous êtes 6…<br><em>et un seul taxi.</em>",
+   "icon": "car",
+   "note": "« On se serre un peu ? »",
+   "dur": 3.4
+  },
+  {
+   "type": "app",
+   "clip": "taxi_reserver",
+   "kicker": "Sur CoVo",
+   "title": "Tu choisis <em>ton véhicule</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Sortie à plusieurs ?<br><em>Prends un Van.</em>",
+   "icon": "van",
+   "note": "Luxe, ComfortX, Berline, 4x4 ou Van.",
+   "dur": 3.0
+  },
+  {
+   "type": "end",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour",
+   "line1": "Bon week-end !",
+   "line2": "Tag ta bande 👇"
+  }
+ ]
+}

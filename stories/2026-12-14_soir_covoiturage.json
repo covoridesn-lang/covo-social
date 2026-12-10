@@ -1,0 +1,48 @@
+{
+ "audience": "client",
+ "format": "reel",
+ "music_seed": 23,
+ "title": "POV : tu as promis à ta mère d'être là pour les fêtes",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "kicker": "POV",
+   "title": "Tu as promis à ta mère<br><em>d'être là pour les fêtes…</em>",
+   "icon": "none",
+   "note": "Et tu n'as toujours rien réservé.",
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "kicker": "Elle",
+   "title": "« Tu arrives<br><em>quand, exactement ? »</em>",
+   "icon": "phone",
+   "dur": 2.6
+  },
+  {
+   "type": "app",
+   "clip": "covoiturage_reserver",
+   "kicker": "Sur CoVo",
+   "title": "Ta place, <em>en quelques clics</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Trajet réservé.<br><em>Maman est rassurée.</em>",
+   "checks": [
+    "Conducteurs vérifiés",
+    "Trajet suivi en temps réel"
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "end",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour",
+   "line1": "Rentre chez toi",
+   "line2": "en toute confiance"
+  }
+ ]
+}

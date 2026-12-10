@@ -1,0 +1,46 @@
+{
+ "audience": "client",
+ "format": "reel",
+ "music_seed": 21,
+ "title": "Galères de Dakar, épisode 1 : le taxi qui négocie",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "kicker": "Galères de Dakar · Ép. 1",
+   "title": "Le taxi qui négocie<br><em>pendant 10 minutes…</em>",
+   "icon": "car",
+   "note": "« Monte d'abord, on va s'arranger. »",
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "kicker": "Et toi",
+   "title": "Tu discutes,<br><em>il fait chaud,<br>t'es en retard.</em>",
+   "icon": "clock",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "clip": "taxi_reserver",
+   "kicker": "Sur CoVo",
+   "title": "Tu choisis, <em>tu réserves</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Le prix s'affiche<br><em>avant de réserver.</em>",
+   "icon": "phone",
+   "note": "Zéro négociation.",
+   "dur": 2.8
+  },
+  {
+   "type": "end",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour",
+   "line1": "Galères de Dakar",
+   "line2": "Épisode 2 mercredi soir"
+  }
+ ]
+}

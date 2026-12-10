@@ -1,0 +1,42 @@
+{
+ "audience": "client",
+ "format": "reel",
+ "music_seed": 26,
+ "title": "Avant / après : rentrer pour les fêtes",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "kicker": "Avant",
+   "title": "« T'es où ? »<br><em>« T'es où ? »<br>« T'es où ?? »</em>",
+   "icon": "phone",
+   "note": "Ta famille, chaque fois que tu voyages.",
+   "dur": 3.4
+  },
+  {
+   "type": "app",
+   "clip": "covoiturage_reserver",
+   "kicker": "Après",
+   "title": "Tu réserves <em>sur CoVo</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "kicker": "Après",
+   "title": "Ta famille suit<br><em>ton trajet en temps réel.</em>",
+   "icon": "route",
+   "route": [
+    "Dakar",
+    "Kaolack"
+   ],
+   "dur": 3.4
+  },
+  {
+   "type": "end",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour",
+   "line1": "Avant / après",
+   "line2": "Tu préfères laquelle ? 👇"
+  }
+ ]
+}

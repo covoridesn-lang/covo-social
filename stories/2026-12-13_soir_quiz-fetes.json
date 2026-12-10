@@ -1,0 +1,52 @@
+{
+ "audience": "client",
+ "format": "reel",
+ "music_seed": 22,
+ "title": "Dis-moi où tu rentres pour les fêtes",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "kicker": "Fêtes de fin d'année",
+   "title": "Dis-moi où tu rentres<br><em>pour les fêtes…</em>",
+   "icon": "none",
+   "note": "Je te dis comment y aller.",
+   "dur": 3.0
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "kicker": "Thiès · Saint-Louis · Kaolack",
+   "title": "Covoiturage CoVo :<br><em>ta place réservée<br>depuis l'app.</em>",
+   "icon": "route",
+   "route": [
+    "Dakar",
+    "Thiès",
+    "Saint-Louis"
+   ],
+   "dur": 3.6
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "kicker": "Et en ville ?",
+   "title": "Un taxi CoVo :<br><em>le prix avant de réserver.</em>",
+   "icon": "car",
+   "dur": 2.8
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Et toi, tu rentres où ?<br><em>Dis-le en commentaire 👇</em>",
+   "icon": "none",
+   "dur": 2.6
+  },
+  {
+   "type": "end",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour",
+   "line1": "Une ville, un trajet",
+   "line2": "Tout est sur CoVo"
+  }
+ ]
+}

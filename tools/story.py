@@ -106,6 +106,7 @@ h1 em{font-style:normal;color:#5EEACC}
 .toggle span{position:absolute;top:14px;left:134px;width:102px;height:102px;border-radius:50%;background:#fff}
 .tlabel{margin-top:34px;font:700 50px SG;color:#5EEACC}
 .rl{font:700 34px SG;fill:#fff}
+.route{overflow:visible}
 /* end card */
 .end .wrap{padding-top:0;justify-content:center}
 .end img{height:190px;margin-bottom:110px}

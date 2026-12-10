@@ -1,0 +1,45 @@
+{
+ "audience": "client",
+ "format": "reel",
+ "music_seed": 25,
+ "title": "Galères de Dakar, épisode 2 : le livreur introuvable",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "kicker": "Galères de Dakar · Ép. 2",
+   "title": "« J'arrive dans 5 minutes »<br><em>…depuis une heure.</em>",
+   "icon": "clock",
+   "dur": 3.2
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "kicker": "Toi",
+   "title": "Tu rappelles.<br><em>Il ne décroche plus.</em>",
+   "icon": "phone",
+   "dur": 2.6
+  },
+  {
+   "type": "app",
+   "clip": "livraison_commander",
+   "kicker": "Sur CoVo",
+   "title": "Tu commandes <em>ta livraison</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Tu suis ton livreur<br><em>en direct dans l'app.</em>",
+   "icon": "moto",
+   "note": "Plus besoin d'appeler.",
+   "dur": 3.0
+  },
+  {
+   "type": "end",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour",
+   "line1": "Galères de Dakar",
+   "line2": "Épisode 3 vendredi soir"
+  }
+ ]
+}

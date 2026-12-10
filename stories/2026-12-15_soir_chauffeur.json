@@ -1,0 +1,40 @@
+{
+ "audience": "partner",
+ "format": "reel",
+ "music_seed": 24,
+ "title": "POV : tu es chauffeur et tu vois le prix avant d'accepter",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "kicker": "POV · Chauffeur",
+   "title": "Tu acceptes une course…<br><em>sans savoir le prix.</em>",
+   "icon": "car",
+   "note": "Et à l'arrivée, surprise.",
+   "dur": 3.2
+  },
+  {
+   "type": "app",
+   "clip": "chauffeur_course",
+   "kicker": "Avec CoVo Pro",
+   "title": "Tu vois le prix <em>avant d'accepter</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Tu acceptes<br><em>en toute clarté.</em>",
+   "checks": [
+    "Aucun solde exigé",
+    "Le prix avant d'accepter"
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "end",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour",
+   "line1": "Chauffeur à Dakar ?",
+   "line2": "Tag un collègue 👇"
+  }
+ ]
+}
