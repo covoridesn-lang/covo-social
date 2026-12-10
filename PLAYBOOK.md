@@ -21,6 +21,16 @@ This file is the source of truth for the weekly automated posting run. Read it i
 - Week files live in `posts/YYYY-MM-DD_week.json` (date = first day of the week covered). Check existing week files so topics, headlines and captions are not repeated from the previous 2 weeks.
 - Posts publish automatically (`autoPublish: true`); there is no review step.
 
+## Growth goal — December 2026 (owner's target)
+- By 31 Dec 2026: **Instagram 1,000 followers, TikTok 1,000 followers, Facebook 200 followers** (on 9 Dec: IG 17, TikTok 44, FB 78).
+- Follower growth now comes before app downloads in the content mix. Every post must give people a reason to follow, not only to download.
+- **Follow CTAs**: every caption ends with a follow line, e.g. "🔔 Abonne-toi à @covoride pour ne rien rater" (TikTok/IG) or "👍 Abonne-toi à la page CoVo" (FB), plus one simple question that invites comments (city, habit, choice: "Tu rentres où pour les fêtes ? 👇"). Story end cards alternate the download CTA with a follow CTA: set the end scene "cta" to "Abonne-toi à @covoride" and "sub" to "Nouvelles vidéos chaque jour" on about half of the videos.
+- **Volume**: TikTok gets **2 videos a day** — 10:00 (main story) and 18:00 Dakar (second story: different hook/angle, series episode, POV, "Dis-moi où tu vas…" style, or a short 7–10 s single-message video). The 18:00 video also goes to Instagram as a Reel (IG second post of the day). Facebook stays 1 post a day. Never post the same video twice on the same network.
+- **Formats that grow followers**: series ("Épisode 2 : …" — people follow to see the next one), POV / relatable everyday Dakar situations (garage, embouteillages, livreur introuvable, taxi qui négocie), "Dis-moi où tu vas…" quizzes, before/after, behind-the-scenes of the field teams (when the owner sends footage). Hook readable in the first second; 8–20 s.
+- **Giveaways / contests** only when the owner has confirmed the prize and dates in this file (never invent a prize). Mechanic when approved: follow @covoride on Instagram + TikTok + the CoVo Facebook page, like, tag 2 friends, comment their city; winners announced on the date given.
+- **Collaborations**: when the owner gives a creator's handle, add them as Instagram collaborator (instagramData.collaborators) on videos they appear in.
+- **Tracking**: every weekly report shows followers per network vs the goal, the daily pace needed for the remaining days, and which posts brought the most new followers (compare follower jumps with publication days).
+
 ## Content focus
 - Main themes, rotated through the week: **Livraison, Taxi, Covoiturage**. Roughly 2 posts each per week, plus 1 slot for driver/livreur recruitment or online sellers (business.covoride.com).
 - **PMR** (service for people with reduced mobility): do NOT feature it, except for a specific event the owner names (done: 3 Dec 2026, International Day of Persons with Disabilities).
