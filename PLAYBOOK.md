@@ -23,7 +23,17 @@ This file is the source of truth for the weekly automated posting run. Read it i
 
 ## Growth goal — December 2026 (owner's target)
 - By 31 Dec 2026: **Instagram 1,000 followers, TikTok 1,000 followers, Facebook 200 followers** (on 9 Dec: IG 17, TikTok 44, FB 78).
-- Follower growth now comes before app downloads in the content mix. Every post must give people a reason to follow, not only to download.
+- **Two goals at the same time: followers AND app users** (owner, 9 Dec). Split by slot:
+  - **Main slot (10:00, all networks) = acquisition.** Clients: download CoVo (www.covoride.com), MYFIRST on delivery; partners: sign up on CoVo Pro (https://partners.covoride.com); online sellers: https://business.covoride.com. End card = download / sign-up CTA. Caption: acquisition CTA first, then the short follow line at the very end.
+  - **Evening slot (18:00, TikTok + Instagram Reel) = followers.** Entertaining / relatable / series content; end card = "Abonne-toi à @covoride" + "Nouvelles vidéos chaque jour"; caption: comment question + follow line, and "Lien dans la bio pour télécharger CoVo".
+  - Carousels and images on the main slot always end on a download or sign-up slide/CTA.
+  - Rough weekly balance: ~60 % of posts push the app (downloads / partner sign-ups), ~40 % push follows — every post still carries both, one as the main CTA and one as the secondary.
+- **Tracked links (GA4 is live on covoride.com, measurement ID G-QJHJNQG6YK)**: in Facebook captions (links are clickable there) use tagged links:
+  - clients: https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=<YYYY-MM-DD_topic>
+  - partners: https://partners.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=<YYYY-MM-DD_topic>
+  - business: https://business.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=<YYYY-MM-DD_topic>
+  On Instagram and TikTok captions links are not clickable: write "Lien dans la bio" and keep the plain domain for readability. Recommended bio links (owner sets them once): https://www.covoride.com/?utm_source=instagram&utm_medium=bio and https://www.covoride.com/?utm_source=tiktok&utm_medium=bio.
+- **Acquisition tracking** in every weekly report: Facebook link clicks per post (FBPO09 / FBPO23) and, when the owner shares them, website visits by source from GA4 and new app sign-ups — alongside follower growth.
 - **Follow CTAs**: every caption ends with a follow line, e.g. "🔔 Abonne-toi à @covoride pour ne rien rater" (TikTok/IG) or "👍 Abonne-toi à la page CoVo" (FB), plus one simple question that invites comments (city, habit, choice: "Tu rentres où pour les fêtes ? 👇"). Story end cards alternate the download CTA with a follow CTA: set the end scene "cta" to "Abonne-toi à @covoride" and "sub" to "Nouvelles vidéos chaque jour" on about half of the videos.
 - **Volume**: TikTok gets **2 videos a day** — 10:00 (main story) and 18:00 Dakar (second story: different hook/angle, series episode, POV, "Dis-moi où tu vas…" style, or a short 7–10 s single-message video). The 18:00 video also goes to Instagram as a Reel (IG second post of the day). Facebook stays 1 post a day. Never post the same video twice on the same network.
 - **Formats that grow followers**: series ("Épisode 2 : …" — people follow to see the next one), POV / relatable everyday Dakar situations (garage, embouteillages, livreur introuvable, taxi qui négocie), "Dis-moi où tu vas…" quizzes, before/after, behind-the-scenes of the field teams (when the owner sends footage). Hook readable in the first second; 8–20 s.
