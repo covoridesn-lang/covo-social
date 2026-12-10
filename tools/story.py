@@ -8,6 +8,7 @@ Usage:  python3 tools/story.py stories/<id>.json videos/<id>.mp4
 Spec:
 {
   "audience": "client" | "partner",          # sets the default end-card CTA
+  "format": "reel" | "feed" | "square",      # 9:16 (default), 4:5 or 1:1
   "music_seed": 3,
   "scenes": [
     {"type": "text", "bg": "dark", "kicker": "POV", "title": "Ta cliente attend sa commande <em>depuis ce matin…</em>",
@@ -41,6 +42,21 @@ CLIPS = {
     "voyage_bagages": (B + "CoVo_Partenaires_Voyage.mp4", 16.4, 21.0),               # bagages autorisés → voyage publié
 }
 HEADER_H = 360
+# Output formats. "reel" = 9:16 (TikTok, Reels); "feed" = 4:5 and "square" = 1:1 for Facebook/Instagram feed video posts.
+# hb = header band height on app scenes; the app recording is cropped from y=360 of the source and placed under it.
+FORMATS = {"reel": {"h": 1920, "hb": 360}, "feed": {"h": 1350, "hb": 250}, "square": {"h": 1080, "hb": 210}}
+FMT_CSS = {
+ "reel": "",
+ "feed": """body{height:1350px}.wrap{padding-top:150px}h1{font-size:72px}.kicker{margin-bottom:30px}.icon{margin-top:60px;zoom:.85}
+  .note{margin-top:50px;font-size:36px}.checks{margin-top:60px}.end img{height:150px;margin-bottom:70px}.end .cta{margin-top:70px}
+  .end .spacer{height:60px}.hdr{height:290px;padding-top:56px;background:linear-gradient(180deg,#071c6b 0%,#0a2470 86%,rgba(10,36,112,0) 100%)}
+  .hdr h1{font-size:56px}.hdr .kicker{margin-bottom:16px}""",
+ "square": """body{height:1080px}.wrap{padding-top:90px}h1{font-size:62px}.kicker{margin-bottom:24px;font-size:26px}.icon{margin-top:36px;zoom:.68}
+  .note{margin-top:30px;font-size:32px}.checks{margin-top:40px}.checks div{font-size:38px}.end img{height:120px;margin-bottom:50px}
+  .end .l1,.end .l2{font-size:54px}.end .cta{margin-top:50px;font-size:40px;padding:24px 50px}.end .sub{margin-top:24px}.end .spacer{height:20px}
+  .hdr{height:250px;padding-top:44px;background:linear-gradient(180deg,#071c6b 0%,#0a2470 84%,rgba(10,36,112,0) 100%)}
+  .hdr h1{font-size:50px}.hdr .kicker{margin-bottom:12px;font-size:22px}""",
+}
 END_DEFAULTS = {"client": ("Télécharge CoVo", "Disponible sur Android et iOS"),
                 "partner": ("Télécharge l'app et inscris-toi", "Application CoVo Pro · Android et iOS")}
 
@@ -144,15 +160,16 @@ def end_scene(sc, audience):
             f'<div class="l1">{sc["line1"]}</div><div class="l2">{sc.get("line2", "")}</div>'
             f'<div class="cta">{sc.get("cta", cta)}</div><div class="sub">{sc.get("sub", sub)}</div><div class="spacer"></div></div></body>')
 
-def header_png(sc, path, pg):
+def header_png(sc, path, pg, fmt="reel"):
     kicker = f'<div class="kicker">{sc["kicker"]}</div>' if sc.get("kicker") else ""
-    pg.set_viewport_size({"width": W, "height": 420})
-    pg.set_content(f'<html><head><style>{CSS}body{{height:420px;background:transparent}}</style></head><body><div class="hdr">{kicker}<h1>{sc["title"]}</h1></div></body></html>')
+    hh = 420 if fmt == "reel" else FORMATS[fmt]["hb"] + 40
+    pg.set_viewport_size({"width": W, "height": hh})
+    pg.set_content(f'<html><head><style>{CSS}{FMT_CSS[fmt]}body{{height:{hh}px;background:transparent}}</style></head><body><div class="hdr">{kicker}<h1>{sc["title"]}</h1></div></body></html>')
     pg.wait_for_timeout(200); pg.screenshot(path=path, omit_background=True)
 
-def capture(pg, body, dur, outdir):
-    pg.set_viewport_size({"width": W, "height": H})
-    pg.set_content(f"<html><head><style>{CSS}</style></head>{body}</html>"); pg.wait_for_timeout(300)
+def capture(pg, body, dur, outdir, fmt="reel"):
+    pg.set_viewport_size({"width": W, "height": FORMATS[fmt]["h"]})
+    pg.set_content(f"<html><head><style>{CSS}{FMT_CSS[fmt]}</style></head>{body}</html>"); pg.wait_for_timeout(300)
     for i in range(int(dur * FPS)):
         pg.evaluate("t => document.getAnimations().forEach(a => { a.pause(); a.currentTime = t; })", i * 1000 / FPS)
         pg.screenshot(path=f"{outdir}/{i:04d}.jpg", type="jpeg", quality=92)
@@ -164,6 +181,7 @@ def enc(args, out):
 def main(spec_path, out):
     spec = json.loads(pathlib.Path(spec_path).read_text())
     aud = spec.get("audience", "client")
+    fmt = spec.get("format", "reel"); h, hb = FORMATS[fmt]["h"], FORMATS[fmt]["hb"]
     sys.path.insert(0, str(ROOT / "tools")); from music import make_track
     with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
         br = pw.chromium.launch()
@@ -173,14 +191,16 @@ def main(spec_path, out):
             if sc["type"] == "app":
                 src, s0, s1 = CLIPS[sc["clip"]]
                 d = min(sc.get("dur", s1 - s0), s1 - s0)
-                pg = br.new_page(); hp = f"{tmp}/h{k}.png"; header_png(sc, hp, pg); pg.close()
+                pg = br.new_page(); hp = f"{tmp}/h{k}.png"; header_png(sc, hp, pg, fmt); pg.close()
+                base = (f"[0:v]scale={W}:{H}[v]" if fmt == "reel" else
+                        f"[0:v]scale={W}:{H},crop={W}:{h - hb}:0:360,pad={W}:{h}:0:{hb}:color=0x071c6b[v]")
                 enc(["-ss", str(s0), "-t", str(d), "-i", str(ROOT / src), "-loop", "1", "-i", hp,
-                     "-filter_complex", f"[0:v]scale={W}:{H}[v];[1:v]format=rgba,fade=in:st=0:d=0.4:alpha=1[h];[v][h]overlay=0:0:shortest=1"], p)
+                     "-filter_complex", f"{base};[1:v]format=rgba,fade=in:st=0:d=0.4:alpha=1[h];[v][h]overlay=0:0:shortest=1"], p)
             else:
                 d = sc.get("dur", 3.0 if sc["type"] == "end" else 2.8)
                 body = end_scene(sc, aud) if sc["type"] == "end" else text_scene(sc)
                 fr = f"{tmp}/f{k}"; pathlib.Path(fr).mkdir()
-                pg = br.new_page(); capture(pg, body, d, fr); pg.close()
+                pg = br.new_page(); capture(pg, body, d, fr, fmt); pg.close()
                 enc(["-framerate", str(FPS), "-i", f"{fr}/%04d.jpg"], p)
             parts.append((p, d))
         br.close()

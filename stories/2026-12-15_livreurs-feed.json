@@ -1,0 +1,12 @@
+{
+ "audience": "partner",
+ "format": "feed",
+ "music_seed": 15,
+ "scenes": [
+  {"type": "text", "bg": "dark", "kicker": "Livreurs", "title": "Tu as une moto<br><em>ou une voiture ?</em>", "icon": "moto", "note": "Deviens livreur CoVo.", "dur": 3.0},
+  {"type": "text", "bg": "dark", "kicker": "Avant", "title": "Attendre les clients<br><em>au bord de la route…</em>", "icon": "clock", "dur": 2.6},
+  {"type": "app", "clip": "livreur_app", "kicker": "Avec CoVo Pro", "title": "Les livraisons arrivent <em>dans l'app</em>"},
+  {"type": "text", "bg": "brand", "title": "Tu livres quand tu veux,<br><em>à ton rythme.</em>", "checks": ["Aucun solde initial", "Suis tes livraisons", "Moto ou voiture"], "dur": 3.2},
+  {"type": "end", "line1": "Livreurs moto et voiture", "line2": "Rejoignez CoVo"}
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "audience": "partner",
+ "slides": [
+  {"type": "text", "bg": "dark", "kicker": "Chauffeurs de taxi", "title": "Chauffeur de taxi ?<br><em>Roule avec CoVo.</em>", "icon": "car", "note": "Glisse pour voir comment ça marche →"},
+  {"type": "text", "bg": "brand", "kicker": "Comment ça marche ?", "title": "3 étapes,<br><em>c'est tout.</em>", "checks": ["Passe en ligne", "Reçois une demande", "Accepte la course"]},
+  {"type": "app", "clip": "chauffeur_course", "t": 0.6, "kicker": "Dans CoVo Pro", "title": "Une demande ?<br><em>Tous les détails d'un coup d'œil</em>"},
+  {"type": "app", "clip": "chauffeur_course", "t": 4.3, "kicker": "Tu décides", "title": "Tu vois le prix <em>avant d'accepter</em>"},
+  {"type": "text", "bg": "brand", "title": "Aucun solde initial<br><em>pour recevoir des courses.</em>", "icon": "toggle", "note": "Tu roules quand tu veux, à ton rythme."},
+  {"type": "end", "line1": "Chauffeurs de taxi", "line2": "Rejoignez CoVo"}
+ ]
+}
