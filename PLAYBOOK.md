@@ -5,8 +5,17 @@ This file is the source of truth for the weekly automated posting run. Read it i
 ## Where things go
 - Pages: Facebook **CoVo**, Instagram **@covoride**, TikTok **@covoride**, all through Metricool (brand "CoVo", blogId `8405875`).
 - One post per day, default **10:00 Africa/Dakar**; adjusted each week from Metricool best times (see below).
-- Each day = **two Metricool posts at the same time, same caption**: (1) Facebook + Instagram; (2) **TikTok only, always the day's story video** (never images on TikTok).
-- Facebook + Instagram **alternate day by day between the static image and the video** (owner's choice, Dec 2026): image day → 1080×1350 JPEG, facebookData/instagramData type "POST"; video day → the day's story video posted as a Reel, facebookData {"type":"REEL"}, instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":false}. Continue the alternation from the last Facebook post of the previous week (if it was a video, start with an image, and vice versa). That gives 3–4 Reels a week. If the analytics show one format clearly winning on reach for 2 weeks in a row, it may take 5 of the 7 days, but keep both formats every week.
+- Each day = **two Metricool posts at the same time, same caption**: (1) Facebook + Instagram; (2) **TikTok only, always the day's 9:16 story video** (never images or carousels on TikTok; render the reel format for TikTok even when FB/IG get feed/square/carousel/image).
+- Facebook + Instagram get a **varied mix of formats, sizes and styles** (owner's choice, Dec 2026 — not all Reels). Each day's post has an "fbig_format":
+  | fbig_format | Size | Made with | Metricool |
+  |---|---|---|---|
+  | reel | 9:16 video | story.py format "reel" | facebookData REEL, instagramData REEL (showReelOnFeed true) |
+  | feed_video | 4:5 video | story.py format "feed" | facebookData POST (normal video post), instagramData REEL (showReelOnFeed true — Instagram publishes every video as a Reel) |
+  | square_video | 1:1 video | story.py format "square" | same as feed_video |
+  | carousel | 4:5, 4–6 slides | tools/carousel.py | media = all slide JPGs in order, facebookData POST, instagramData POST |
+  | image | 4:5 static | tools/render.py (illustrated scenes) | facebookData POST, instagramData POST |
+  Weekly mix for 7 days: 2 reel, 1–2 feed_video/square_video, 1–2 carousel, 1–2 image. **Never the same fbig_format two days in a row** (check the last day of the previous week). Good fits: reel for POV/hook stories, carousel for "comment ça marche" / recruitment / tips, image for seasonal or simple messages, feed/square video for app demos. Owner-supplied 9:16 brand videos are reels on FB/IG (or become a carousel built from their frames to keep the mix) and always go to TikTok as they are.
+  Analytics can shift the mix (a format that wins reach for 2 weeks in a row can take 1 more day), but keep at least 3 different formats every week.
 - Images are 1080×1350 JPEG (TikTok rejects PNG), rendered with `python3 tools/render.py posts/<file>.json images`, committed to `main`, then referenced as
   `https://raw.githubusercontent.com/covoridesn-lang/covo-social/main/images/<id>.jpg`.
 - Week files live in `posts/YYYY-MM-DD_week.json` (date = first day of the week covered). Check existing week files so topics, headlines and captions are not repeated from the previous 2 weeks.
