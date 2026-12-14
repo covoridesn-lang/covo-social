@@ -2,6 +2,11 @@
 
 This file is the source of truth for the weekly automated posting run. Read it in full before writing posts.
 
+## Current setup (owner's decisions, 12–13 Dec 2026 — override anything below that says otherwise)
+- Scheduling goes through **Buffer** only (free plan: 3 channels, max 10 queued posts per channel). **Never create or update Metricool posts**; Metricool is read-only (analytics, best times). Images/videos are uploaded to Buffer from the raw GitHub URLs.
+- **One post per day** (main slot, default 10:00 Dakar). No 18:00 evening video. Each main post is acquisition-led and ends with a follow line.
+- Week files hold `text` (Instagram + TikTok, "lien dans la bio") and `text_fb` (Facebook, tagged UTM link).
+
 ## Where things go
 - Pages: Facebook **CoVo**, Instagram **@covoride**, TikTok **@covoride**, all through Metricool (brand "CoVo", blogId `8405875`).
 - One post per day, default **10:00 Africa/Dakar**; adjusted each week from Metricool best times (see below).

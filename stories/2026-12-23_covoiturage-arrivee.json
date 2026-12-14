@@ -1,0 +1,46 @@
+{
+ "audience": "client",
+ "music_seed": 23,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "« Tu arrives<br><em>à quelle heure ? »</em>",
+   "kicker": "Appel de maman",
+   "icon": "phone",
+   "note": "Et tu n'as pas encore ta place…",
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Réponds avec<br><em>une vraie heure.</em>",
+   "icon": "clock",
+   "dur": 2.6
+  },
+  {
+   "type": "app",
+   "clip": "covoiturage_reserver",
+   "kicker": "Sur CoVo",
+   "title": "Choisis ton <em>heure de départ</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Ta famille peut suivre<br><em>ton trajet en direct.</em>",
+   "icon": "route",
+   "route": [
+    "Dakar",
+    "Thiès",
+    "Kaolack"
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "end",
+   "line1": "Maman est rassurée",
+   "line2": "Toi aussi",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ]
+}

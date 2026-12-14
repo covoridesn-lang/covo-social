@@ -1,0 +1,45 @@
+{
+ "audience": "partner",
+ "music_seed": 21,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Chauffeur de taxi,<br><em>tu tournes à vide ?</em>",
+   "kicker": "Chauffeurs",
+   "icon": "car",
+   "note": "À chercher le prochain client…",
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Et après,<br><em>il faut négocier.</em>",
+   "icon": "clock",
+   "dur": 2.6
+  },
+  {
+   "type": "app",
+   "clip": "chauffeur_course",
+   "kicker": "Avec CoVo Pro",
+   "title": "Les courses arrivent <em>dans l'app</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Tu décides<br><em>en connaissant le prix.</em>",
+   "checks": [
+    "Prix affiché avant d'accepter",
+    "Aucun solde initial",
+    "Tu roules à ton rythme"
+   ],
+   "dur": 3.4
+  },
+  {
+   "type": "end",
+   "line1": "Chauffeurs de taxi",
+   "line2": "Rejoignez CoVo",
+   "sub": "CoVo Pro · Abonne-toi à @covoride"
+  }
+ ]
+}

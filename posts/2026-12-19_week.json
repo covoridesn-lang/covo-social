@@ -1,0 +1,86 @@
+[
+ {
+  "id": "2026-12-19_covoiturage-quiz",
+  "date": "2026-12-19T10:00:00",
+  "tag": "Covoiturage",
+  "headline": "Tu es quel<br><em>voyageur ?</em>",
+  "sub": "Réserve ta place en covoiturage depuis l'app.",
+  "visual": {
+   "kind": "route",
+   "from": "Dakar",
+   "to": "Saint-Louis"
+  },
+  "fbig_format": "reel",
+  "hook": "Pour les fêtes, tu es quel voyageur ?",
+  "text": "Pour les fêtes, tu es quel voyageur ? 🎄\n\n1️⃣ Je réserve tôt\n2️⃣ Je réserve la veille\n3️⃣ « On verra sur place »\n\nSur CoVo, ta place en covoiturage se réserve depuis l'app.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Covoiturage #Fêtes #Sénégal\n\nRéponds 1, 2 ou 3 en commentaire 👇\n🔔 Abonne-toi à @covoride",
+  "text_fb": "Pour les fêtes, tu es quel voyageur ? 🎄\n\n1️⃣ Je réserve tôt\n2️⃣ Je réserve la veille\n3️⃣ « On verra sur place »\n\nSur CoVo, ta place en covoiturage se réserve depuis l'app.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2026-12-19_covoiturage-quiz\n\n#COVO #Covoiturage #Fêtes #Sénégal\n\nRéponds 1, 2 ou 3 en commentaire 👇\n👍 Abonne-toi à la page CoVo"
+ },
+ {
+  "id": "2026-12-20_taxi-valises",
+  "date": "2026-12-20T10:00:00",
+  "tag": "Taxi",
+  "headline": "3 valises&nbsp;?<br><em>Prends le bon taxi.</em>",
+  "sub": "Choisis ton véhicule dans l'app : Van, 4x4, Berline… Le prix s'affiche avant de réserver.",
+  "visual": {
+   "kind": "list",
+   "items": [
+    "Van ou 4x4 pour les bagages",
+    "Prix affiché avant de réserver",
+    "Réservation depuis l'app"
+   ]
+  },
+  "fbig_format": "image",
+  "hook": "Toi qui arrives avec 3 valises…",
+  "text": "Toi qui arrives à Dakar avec 3 valises et un carton « pour la famille » 🧳\n\nPas besoin de tout entasser : sur CoVo, tu choisis ton véhicule (Van, 4x4, Berline, ComfortX ou Luxe) et le prix s'affiche avant de réserver.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Taxi #Dakar #Sénégal\n\nEnvoie ça à la personne qui voyage avec toute sa maison 😄\n🔔 Abonne-toi à @covoride",
+  "text_fb": "Toi qui arrives à Dakar avec 3 valises et un carton « pour la famille » 🧳\n\nPas besoin de tout entasser : sur CoVo, tu choisis ton véhicule (Van, 4x4, Berline, ComfortX ou Luxe) et le prix s'affiche avant de réserver.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2026-12-20_taxi-valises\n\n#COVO #Taxi #Dakar #Sénégal\n\nEnvoie ça à la personne qui voyage avec toute sa maison 😄\n👍 Abonne-toi à la page CoVo",
+  "scene": "taxi",
+  "cta": "Télécharge CoVo",
+  "footnote": "Réserve sur<br><b>covoride.com</b>"
+ },
+ {
+  "id": "2026-12-21_carousel-chauffeurs-taxi",
+  "date": "2026-12-21T10:00:00",
+  "tag": "Chauffeurs de taxi",
+  "headline": "Chauffeur de taxi&nbsp;?<br><em>Roule avec CoVo.</em>",
+  "sub": "Comment ça marche, en 3 étapes.",
+  "visual": {
+   "kind": "list",
+   "items": []
+  },
+  "fbig_format": "carousel",
+  "hook": "Chauffeur de taxi ? Roule avec CoVo.",
+  "text": "Chauffeur de taxi ? Voici comment ça marche sur CoVo Pro 🚕\n\n1️⃣ Passe en ligne\n2️⃣ Reçois une demande\n3️⃣ Accepte la course\n\nTu vois le prix avant d'accepter, et aucun solde initial n'est demandé pour recevoir des courses.\n\n👉 Inscris-toi sur CoVo Pro, lien dans la bio (partners.covoride.com)\n\n#COVO #Chauffeur #Taxi #Sénégal\n\nTag un collègue chauffeur 👇\n🔔 Abonne-toi à @covoride",
+  "text_fb": "Chauffeur de taxi ? Voici comment ça marche sur CoVo Pro 🚕\n\n1️⃣ Passe en ligne\n2️⃣ Reçois une demande\n3️⃣ Accepte la course\n\nTu vois le prix avant d'accepter, et aucun solde initial n'est demandé pour recevoir des courses.\n\n👉 Télécharge CoVo Pro et inscris-toi : https://partners.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2026-12-21_carousel-chauffeurs-taxi\n\n#COVO #Chauffeur #Taxi #Sénégal\n\nTag un collègue chauffeur 👇\n👍 Abonne-toi à la page CoVo"
+ },
+ {
+  "id": "2026-12-22_livraison-cles",
+  "date": "2026-12-22T10:00:00",
+  "tag": "Livraison",
+  "headline": "Tes clés oubliées&nbsp;?<br><em>Un livreur y va.</em>",
+  "sub": "Commande dans l'app et suis ta livraison en direct.",
+  "visual": {
+   "kind": "list",
+   "items": []
+  },
+  "fbig_format": "reel",
+  "hook": "Tes clés sont restées chez ton ami…",
+  "text": "Tes clés sont restées chez ton ami… à l'autre bout de Dakar 🔑\n\nPas besoin de traverser la ville : sur CoVo, un livreur les récupère et te les apporte, et tu suis la livraison en direct.\n\n🎁 1re commande : -10 % avec le code MYFIRST.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Livraison #Dakar #Sénégal\n\nTag l'ami qui oublie toujours tout 👇\n🔔 Abonne-toi à @covoride",
+  "text_fb": "Tes clés sont restées chez ton ami… à l'autre bout de Dakar 🔑\n\nPas besoin de traverser la ville : sur CoVo, un livreur les récupère et te les apporte, et tu suis la livraison en direct.\n\n🎁 1re commande : -10 % avec le code MYFIRST.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2026-12-22_livraison-cles\n\n#COVO #Livraison #Dakar #Sénégal\n\nTag l'ami qui oublie toujours tout 👇\n👍 Abonne-toi à la page CoVo"
+ },
+ {
+  "id": "2026-12-23_covoiturage-arrivee",
+  "date": "2026-12-23T10:00:00",
+  "tag": "Covoiturage",
+  "headline": "« Tu arrives<br><em>à quelle heure ? »</em>",
+  "sub": "Choisis ton départ en covoiturage depuis l'app.",
+  "visual": {
+   "kind": "route",
+   "from": "Dakar",
+   "to": "Kaolack"
+  },
+  "fbig_format": "feed_video",
+  "hook": "« Tu arrives à quelle heure ? »",
+  "text": "Maman au téléphone : « Tu arrives à quelle heure ? » 📞\n\nSur CoVo, tu choisis ton heure de départ, tu réserves ta place, et ta famille peut suivre ton trajet en temps réel. Dakar, Thiès, Saint-Louis, Kaolack.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Covoiturage #Kaolack #Sénégal\n\nTu rentres dans quelle ville ? 👇\n🔔 Abonne-toi à @covoride",
+  "text_fb": "Maman au téléphone : « Tu arrives à quelle heure ? » 📞\n\nSur CoVo, tu choisis ton heure de départ, tu réserves ta place, et ta famille peut suivre ton trajet en temps réel. Dakar, Thiès, Saint-Louis, Kaolack.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2026-12-23_covoiturage-arrivee\n\n#COVO #Covoiturage #Kaolack #Sénégal\n\nTu rentres dans quelle ville ? 👇\n👍 Abonne-toi à la page CoVo"
+ }
+]

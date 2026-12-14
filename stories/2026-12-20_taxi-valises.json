@@ -1,0 +1,43 @@
+{
+ "audience": "client",
+ "music_seed": 20,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Toi qui arrives<br><em>avec 3 valises…</em>",
+   "kicker": "Fêtes à Dakar",
+   "icon": "car",
+   "note": "…et un carton « pour la famille ».",
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "« Ça rentre,<br><em>t'inquiète. »</em>",
+   "icon": "box",
+   "note": "Non. Ça ne rentre pas.",
+   "dur": 3.0
+  },
+  {
+   "type": "app",
+   "clip": "taxi_reserver",
+   "kicker": "Sur CoVo",
+   "title": "Choisis le <em>bon véhicule</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Van ou 4x4 :<br><em>tes valises suivent.</em>",
+   "icon": "van",
+   "note": "Et le prix s'affiche avant de réserver.",
+   "dur": 3.2
+  },
+  {
+   "type": "end",
+   "line1": "Taxi CoVo",
+   "line2": "La voiture qu'il te faut",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ]
+}

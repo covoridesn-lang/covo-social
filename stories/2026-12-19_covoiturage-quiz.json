@@ -1,0 +1,49 @@
+{
+ "audience": "client",
+ "music_seed": 19,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Pour les fêtes,<br><em>tu es quel voyageur ?</em>",
+   "kicker": "Test rapide",
+   "checks": [
+    "1. Je réserve tôt",
+    "2. Je réserve la veille",
+    "3. « On verra sur place »"
+   ],
+   "dur": 4.2
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Si tu as répondu 3…<br><em>ce message est pour toi.</em>",
+   "icon": "clock",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "clip": "covoiturage_reserver",
+   "kicker": "Sur CoVo",
+   "title": "Choisis ton trajet et <em>ta place</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Rentre chez toi<br><em>en toute confiance.</em>",
+   "icon": "route",
+   "route": [
+    "Dakar",
+    "Thiès",
+    "Saint-Louis"
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "end",
+   "line1": "Réserve ta place",
+   "line2": "avant tout le monde",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ]
+}

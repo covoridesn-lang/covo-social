@@ -1,0 +1,41 @@
+{
+ "audience": "client",
+ "music_seed": 22,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Tes clés sont restées<br><em>chez ton ami…</em>",
+   "kicker": "Ça sent le vécu",
+   "icon": "box",
+   "note": "À l'autre bout de Dakar.",
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Et tu dois traverser<br><em>toute la ville ?</em>",
+   "icon": "clock",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "clip": "livraison_commander",
+   "kicker": "Reste chez toi",
+   "title": "Commande ta <em>livraison</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Un livreur les récupère.<br><em>Toi, tu suis en direct.</em>",
+   "icon": "moto",
+   "dur": 3.2
+  },
+  {
+   "type": "end",
+   "line1": "Oublié quelque chose ?",
+   "line2": "CoVo te le ramène",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ]
+}
