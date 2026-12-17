@@ -1,0 +1,45 @@
+{
+ "audience": "partner",
+ "music_seed": 26,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Ta moto dort<br><em>devant la maison ?</em>",
+   "kicker": "Livreurs",
+   "icon": "moto",
+   "note": "Elle pourrait rouler avec toi.",
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Deviens livreur<br><em>avec CoVo Pro.</em>",
+   "icon": "box",
+   "dur": 2.6
+  },
+  {
+   "type": "app",
+   "clip": "livreur_app",
+   "kicker": "Dans CoVo Pro",
+   "title": "Passe en ligne, <em>suis tes livraisons</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Tu décides<br><em>en connaissant le prix.</em>",
+   "checks": [
+    "Prix affiché avant d'accepter",
+    "Aucun solde initial",
+    "Tu roules à ton rythme"
+   ],
+   "dur": 3.6
+  },
+  {
+   "type": "end",
+   "line1": "Tu as une moto ?",
+   "line2": "Livre avec CoVo",
+   "sub": "CoVo Pro · Abonne-toi à @covoride"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+[
+ {
+  "id": "2026-12-24_livraison-cadeau-veille",
+  "date": "2026-12-24T10:00:00",
+  "tag": "Livraison",
+  "headline": "Un cadeau resté<br><em>à la maison ?</em>",
+  "sub": "Commande ta livraison et suis-la en direct.",
+  "visual": {
+   "kind": "list",
+   "items": []
+  },
+  "fbig_format": "reel",
+  "hook": "Le 24, un cadeau est encore chez toi ?",
+  "text": "24 décembre… et un cadeau est encore chez toi 🎁\n\nSur CoVo, tu commandes ta livraison, un livreur vient le chercher et tu suis le trajet en direct.\n\n🎁 1re commande : -10 % avec le code MYFIRST.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Livraison #Noël #Sénégal\n\nEnvoie ça à celui qui fait tout à la dernière minute 👇\n🔔 Abonne-toi à @covoride",
+  "text_fb": "24 décembre… et un cadeau est encore chez toi 🎁\n\nSur CoVo, tu commandes ta livraison, un livreur vient le chercher et tu suis le trajet en direct.\n\n🎁 1re commande : -10 % avec le code MYFIRST.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2026-12-24_livraison-cadeau-veille\n\n#COVO #Livraison #Noël #Sénégal\n\nEnvoie ça à celui qui fait tout à la dernière minute 👇\n👍 Abonne-toi à la page CoVo"
+ },
+ {
+  "id": "2026-12-25_taxi-noel",
+  "date": "2026-12-25T10:00:00",
+  "tag": "Taxi",
+  "headline": "Joyeux Noël&nbsp;!<br><em>On t'attend où ?</em>",
+  "sub": "Réserve ton taxi dans l'app. Le prix s'affiche avant.",
+  "visual": {
+   "kind": "list",
+   "items": [
+    "Réservation depuis l'app",
+    "Prix affiché avant de réserver",
+    "Van, 4x4, Berline…"
+   ]
+  },
+  "fbig_format": "image",
+  "hook": "Joyeux Noël ! On t'attend chez la famille.",
+  "text": "Joyeux Noël à toutes les familles qui le fêtent, et belles fêtes à tous 🎄\n\nOn t'attend chez les proches ? Sur CoVo, tu réserves ton taxi depuis l'app et le prix s'affiche avant de réserver.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Taxi #Noël #Sénégal\n\nTu passes la journée chez qui ? 👇\n🔔 Abonne-toi à @covoride",
+  "text_fb": "Joyeux Noël à toutes les familles qui le fêtent, et belles fêtes à tous 🎄\n\nOn t'attend chez les proches ? Sur CoVo, tu réserves ton taxi depuis l'app et le prix s'affiche avant de réserver.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2026-12-25_taxi-noel\n\n#COVO #Taxi #Noël #Sénégal\n\nTu passes la journée chez qui ? 👇\n👍 Abonne-toi à la page CoVo",
+  "scene": "taxi",
+  "cta": "Télécharge CoVo",
+  "footnote": "Réserve sur<br><b>covoride.com</b>"
+ },
+ {
+  "id": "2026-12-26_livreurs-moto",
+  "date": "2026-12-26T10:00:00",
+  "tag": "Livreurs",
+  "headline": "Ta moto dort&nbsp;?<br><em>Livre avec CoVo.</em>",
+  "sub": "Le prix s'affiche avant d'accepter.",
+  "visual": {
+   "kind": "list",
+   "items": []
+  },
+  "fbig_format": "square_video",
+  "hook": "Ta moto dort devant la maison ?",
+  "text": "Ta moto dort devant la maison ? 🏍️\n\nAvec CoVo Pro, tu reçois des livraisons dans l'app.\n✅ Prix affiché avant d'accepter\n✅ Aucun solde initial pour recevoir des courses\n✅ Tu roules à ton rythme\n\n👉 Inscris-toi sur CoVo Pro, lien dans la bio (partners.covoride.com)\n\n#COVO #Livreur #Moto #Sénégal\n\nTag un ami qui a une moto 👇\n🔔 Abonne-toi à @covoride",
+  "text_fb": "Ta moto dort devant la maison ? 🏍️\n\nAvec CoVo Pro, tu reçois des livraisons dans l'app.\n✅ Prix affiché avant d'accepter\n✅ Aucun solde initial pour recevoir des courses\n✅ Tu roules à ton rythme\n\n👉 Télécharge CoVo Pro et inscris-toi : https://partners.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2026-12-26_livreurs-moto\n\n#COVO #Livreur #Moto #Sénégal\n\nTag un ami qui a une moto 👇\n👍 Abonne-toi à la page CoVo"
+ },
+ {
+  "id": "2026-12-27_retour-fetes",
+  "date": "2026-12-27T10:00:00",
+  "tag": "Covoiturage",
+  "headline": "Les fêtes finies,<br><em>tu rentres comment ?</em>",
+  "sub": "Réserve ta place en covoiturage depuis l'app.",
+  "visual": {
+   "kind": "route",
+   "from": "Saint-Louis",
+   "to": "Dakar"
+  },
+  "fbig_format": "carousel",
+  "hook": "Les fêtes finies, tu rentres comment ?",
+  "text": "Les fêtes finies, tu rentres comment ? 🚗\n\nSur CoVo : choisis ton trajet, ta date et ton départ, puis réserve ta place. Dakar, Thiès, Saint-Louis, Kaolack.\n\nRentre chez toi en toute confiance.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Covoiturage #Fêtes #Sénégal\n\nTon retour, c'est vers quelle ville ? 👇\n🔔 Abonne-toi à @covoride",
+  "text_fb": "Les fêtes finies, tu rentres comment ? 🚗\n\nSur CoVo : choisis ton trajet, ta date et ton départ, puis réserve ta place. Dakar, Thiès, Saint-Louis, Kaolack.\n\nRentre chez toi en toute confiance.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2026-12-27_retour-fetes\n\n#COVO #Covoiturage #Fêtes #Sénégal\n\nTon retour, c'est vers quelle ville ? 👇\n👍 Abonne-toi à la page CoVo"
+ }
+]

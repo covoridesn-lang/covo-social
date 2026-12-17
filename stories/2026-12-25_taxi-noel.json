@@ -1,0 +1,42 @@
+{
+ "audience": "client",
+ "music_seed": 25,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Noël : on t'attend<br><em>chez la famille.</em>",
+   "kicker": "25 décembre",
+   "icon": "car",
+   "note": "Et tu es encore à la maison…",
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "« Je suis en route ! »<br><em>Vraiment ?</em>",
+   "icon": "phone",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "clip": "taxi_reserver",
+   "kicker": "Sur CoVo",
+   "title": "Réserve ton <em>taxi</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Tu vois le prix<br><em>avant de réserver.</em>",
+   "icon": "car",
+   "note": "Joyeux Noël de la part de CoVo 🎄",
+   "dur": 3.2
+  },
+  {
+   "type": "end",
+   "line1": "Joyeux Noël",
+   "line2": "Bonne route avec CoVo",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ]
+}

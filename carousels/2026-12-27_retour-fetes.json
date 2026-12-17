@@ -1,0 +1,56 @@
+{
+ "audience": "client",
+ "slides": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Les fêtes finies,<br><em>tu rentres comment ?</em>",
+   "kicker": "Retour des fêtes",
+   "icon": "car",
+   "note": "Glisse pour préparer ton retour →"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Ta place,<br><em>en 3 étapes.</em>",
+   "kicker": "Covoiturage",
+   "checks": [
+    "Choisis ton trajet",
+    "Choisis ta date et ton départ",
+    "Réserve ta place"
+   ]
+  },
+  {
+   "type": "app",
+   "clip": "covoiturage_reserver",
+   "t": 0.8,
+   "kicker": "Dans CoVo",
+   "title": "Choisis ton <em>trajet</em>"
+  },
+  {
+   "type": "app",
+   "clip": "covoiturage_reserver",
+   "t": 4.4,
+   "kicker": "Ensuite",
+   "title": "Choisis ton <em>départ</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Dakar, Thiès,<br><em>Saint-Louis, Kaolack.</em>",
+   "icon": "route",
+   "route": [
+    "Dakar",
+    "Thiès",
+    "Saint-Louis"
+   ],
+   "note": "Rentre chez toi en toute confiance."
+  },
+  {
+   "type": "end",
+   "line1": "Ton retour ?",
+   "line2": "Réserve ta place",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ]
+}

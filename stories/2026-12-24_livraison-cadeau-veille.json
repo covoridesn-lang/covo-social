@@ -1,0 +1,41 @@
+{
+ "audience": "client",
+ "music_seed": 24,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Le 24, et un cadeau<br><em>est encore chez toi ?</em>",
+   "kicker": "Alerte cadeau",
+   "icon": "box",
+   "note": "On ne juge pas.",
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Et toi, tu dois encore<br><em>te préparer…</em>",
+   "icon": "clock",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "clip": "livraison_commander",
+   "kicker": "Sur CoVo",
+   "title": "Commande ta <em>livraison</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Un livreur passe le prendre.<br><em>Toi, tu suis en direct.</em>",
+   "icon": "moto",
+   "dur": 3.2
+  },
+  {
+   "type": "end",
+   "line1": "Un cadeau à faire porter ?",
+   "line2": "CoVo s'en charge",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ]
+}

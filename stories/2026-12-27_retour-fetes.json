@@ -1,0 +1,46 @@
+{
+ "audience": "client",
+ "music_seed": 27,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Les fêtes finies,<br><em>tu rentres comment ?</em>",
+   "kicker": "Retour",
+   "icon": "car",
+   "note": "Ne dis pas « on verra ».",
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "La veille du départ,<br><em>toujours pas de place…</em>",
+   "icon": "clock",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "clip": "covoiturage_reserver",
+   "kicker": "Sur CoVo",
+   "title": "Réserve ta place <em>dès maintenant</em>"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Rentre chez toi<br><em>en toute confiance.</em>",
+   "icon": "route",
+   "route": [
+    "Dakar",
+    "Thiès",
+    "Saint-Louis"
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "end",
+   "line1": "Ton retour ?",
+   "line2": "Réserve ta place",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ]
+}
