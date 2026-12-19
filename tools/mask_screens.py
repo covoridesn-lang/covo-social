@@ -58,7 +58,18 @@ MASKS.update({
  "taxi_course_recherche": [(760, 1560, 380, 220)],                                     # tarif
  "taxi_demande_depart_destination": [(0, 2190, 1170, 12)],
 })
-UNSAFE = ["taxi_paiement_promo", "livraison_paiement_promo", "(client taxi: payment page x2 and vehicle-price screens x3 never saved; driver: cash dialog, tarif modal, bookings list, payment split, never saved)"]
+MASKS.update({
+ # --- Client app, voyage booking flow (19 Dec 2026) ---
+ "voyage_reservation_details": [(95, 1340, 700, 120), (48, 2035, 1075, 145)],          # statut paiement, bouton payer
+ "voyage_reservation_details_haut": [(845, 555, 280, 105), (95, 2005, 700, 120)],      # tarif, statut paiement
+ "voyage_sieges_selectionne": [(730, 350, 350, 150), (730, 2060, 350, 120), (130, 2210, 910, 322)],  # tarifs, promo
+ "voyage_sieges_libre": [(730, 350, 350, 150), (50, 2260, 1070, 272)],                 # tarif, mode de paiement
+ "voyage_details_trajet_2": [(730, 2125, 350, 150)],                                   # tarif
+ "voyage_liste_resultats": [(840, 590, 250, 75)],                                      # tarif
+ "voyage_choix_vehicule": [(50, 1560, 1070, 195)],                                     # ligne PMR
+ "voyage_trouver_trajet_2": [],
+})
+UNSAFE = ["taxi_paiement_promo", "livraison_paiement_promo", "(client voyages: bookings list, pay-now/promo pages x2 never saved; client taxi: payment page x2 and vehicle-price screens x3 never saved; driver: cash dialog, tarif modal, bookings list, payment split, never saved)"]
 (ROOT / "clean").mkdir(exist_ok=True)
 for name, boxes in MASKS.items():
     im = Image.open(ROOT / "original" / f"{name}.png").convert("RGB")

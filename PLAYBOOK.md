@@ -129,3 +129,9 @@ This file is the source of truth for the weekly automated posting run. Read it i
 - Story order for a taxi video: demande → recherche → chauffeur en route → évaluation. Tarif, statut de paiement, téléphone et code client sont floutés par `tools/mask_screens.py`.
 - NOT saved (prices / payment / PMR): the two "Paiement" pages and the three vehicle-price screens (they list prices and the PMR service). Never use `taxi_paiement_promo`.
 - These test screens show Surrey (Canada) addresses and the owner's test photo. For Senegal-facing posts prefer `taxi_ou_allons_nous` (Dakar addresses) for the first scene, or crop the address area.
+
+### Client app, voyage (covoiturage) booking flow, new design (screenshots from 19 Dec 2026)
+- Clean copies in `assets/app-screens-v2/clean/`: voyage_trouver_trajet_2 (Trouver un trajet, Bakel → Dakar), voyage_choix_vehicule (types de véhicule, ligne PMR floutée), voyage_liste_resultats (trajet trouvé, 4 places), voyage_details_trajet_2 (détails du trajet), voyage_sieges_libre and voyage_sieges_selectionne (plan des sièges, siège A1), voyage_reservation_details and voyage_reservation_details_haut (réservation confirmée, chauffeur, véhicule).
+- Story order for a covoiturage video: trouver un trajet → liste de résultats → choix du siège → réservation confirmée. Tarif, statut de paiement, bouton payer, mode de paiement et promo sont floutés par `tools/mask_screens.py`.
+- NOT saved (prices / payment methods / promo): "Mes Réservations" list with Payer / Payer le solde, and the two "Combien payer maintenant ?" pages with the payment method. Never use them.
+- Test data in these screens: Bamba Sylla test photo, vehicle 827227. Dates are in 2027, so avoid zooming on the date.
