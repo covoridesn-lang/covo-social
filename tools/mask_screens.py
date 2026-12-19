@@ -28,7 +28,26 @@ MASKS = {
  "livreur_itineraire": [],
  "livreur_nouvelle_course": [(800, 510, 300, 90), (225, 905, 500, 60), (55, 1295, 700, 160)],  # prix, téléphone, tarif                                   # téléphone destinataire
 }
-UNSAFE = ["taxi_paiement_promo", "livraison_paiement_promo"]
+MASKS.update({
+ # --- CoVo Pro, taxi-driver app (19 Dec 2026) ---
+ "chauffeur_courses_liste": [(790, 660, 320, 100)],                                    # prix
+ "chauffeur_navigation": [],
+ "chauffeur_code_client": [(130, 1940, 910, 140), (760, 1170, 380, 130), (30, 1375, 1110, 120)],   # code, tarif, paiement
+ "chauffeur_embarquer_appel": [(760, 1150, 380, 150), (30, 1375, 1110, 120), (170, 1130, 220, 0)], # tarif, paiement
+ "chauffeur_embarquer_carte": [(760, 1665, 380, 140), (30, 1870, 1110, 120)],
+ "chauffeur_notif_course_acceptee": [(760, 1665, 380, 140), (30, 1870, 1110, 120)],
+ "chauffeur_nouvelle_course": [(55, 1360, 720, 150)],                                  # tarif
+ "chauffeur_zones_demande": [],
+ "chauffeur_colis_tarification": [(90, 670, 990, 160)],                                # champ tarif
+ "chauffeur_annoncer_voyage_colis": [(90, 2080, 990, 160)],
+ "chauffeur_voyages_colis_vide": [],
+ "chauffeur_voyage_details": [(108, 1975, 955, 230)],                                  # prix de base
+ "chauffeur_creer_voyage_prix": [(600, 755, 490, 160)],                                # prix
+ "chauffeur_creer_voyage_itineraire": [],
+ "chauffeur_creer_voyage_bagages": [],
+ "chauffeur_creer_voyage_plan_sieges": [(600, 2150, 490, 90)],
+})
+UNSAFE = ["taxi_paiement_promo", "livraison_paiement_promo", "(driver: cash dialog, tarif modal, bookings list, payment split, never saved)"]
 (ROOT / "clean").mkdir(exist_ok=True)
 for name, boxes in MASKS.items():
     im = Image.open(ROOT / "original" / f"{name}.png").convert("RGB")
