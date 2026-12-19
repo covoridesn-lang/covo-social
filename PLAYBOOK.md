@@ -123,3 +123,9 @@ This file is the source of truth for the weekly automated posting run. Read it i
 - Use with `"shot"` scenes for partner (CoVo Pro) taxi and voyage videos instead of the old `chauffeur_course`, `voyage_creer`, `voyage_bagages` clips.
 - Four driver screens were NOT saved because they are mostly prices/payment: the cash confirmation dialog, the "Tarif de la course" sheet, the bookings list (Wave, phones) and the payment split.
 - Still to come from the owner: client-app taxi ride screenshots (tracking, driver on the way).
+
+### Client app, taxi ride flow, new design (screenshots from 19 Dec 2026)
+- Clean copies in `assets/app-screens-v2/clean/`: taxi_demande_depart_destination (où allons-nous + types de véhicule), taxi_course_recherche (recherche d'un chauffeur), taxi_course_chauffeur_en_route (chauffeur trouvé, Appeler / Message), taxi_course_en_cours (course en cours + SOS), taxi_course_arrivee, taxi_course_terminee, taxi_course_evaluation (notation du chauffeur), taxi_course_chargement (animation voiture, aucun texte).
+- Story order for a taxi video: demande → recherche → chauffeur en route → évaluation. Tarif, statut de paiement, téléphone et code client sont floutés par `tools/mask_screens.py`.
+- NOT saved (prices / payment / PMR): the two "Paiement" pages and the three vehicle-price screens (they list prices and the PMR service). Never use `taxi_paiement_promo`.
+- These test screens show Surrey (Canada) addresses and the owner's test photo. For Senegal-facing posts prefer `taxi_ou_allons_nous` (Dakar addresses) for the first scene, or crop the address area.

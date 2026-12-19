@@ -47,7 +47,18 @@ MASKS.update({
  "chauffeur_creer_voyage_bagages": [],
  "chauffeur_creer_voyage_plan_sieges": [(600, 2150, 490, 90)],
 })
-UNSAFE = ["taxi_paiement_promo", "livraison_paiement_promo", "(driver: cash dialog, tarif modal, bookings list, payment split, never saved)"]
+MASKS.update({
+ # --- Client app, taxi ride flow (19 Dec 2026) ---
+ "taxi_course_chargement": [],
+ "taxi_course_evaluation": [(465, 1265, 410, 90)],                                     # téléphone chauffeur
+ "taxi_course_terminee": [(760, 1690, 380, 250), (600, 2000, 540, 140)],               # tarif, statut paiement
+ "taxi_course_en_cours": [(760, 1330, 380, 250), (600, 1140, 540, 140)],               # tarif, statut paiement
+ "taxi_course_arrivee": [(760, 1880, 380, 220), (600, 1640, 540, 150)],                # tarif, bouton payer
+ "taxi_course_chauffeur_en_route": [(60, 1135, 700, 150), (760, 1610, 380, 220)],      # code client, tarif
+ "taxi_course_recherche": [(760, 1560, 380, 220)],                                     # tarif
+ "taxi_demande_depart_destination": [(0, 2190, 1170, 12)],
+})
+UNSAFE = ["taxi_paiement_promo", "livraison_paiement_promo", "(client taxi: payment page x2 and vehicle-price screens x3 never saved; driver: cash dialog, tarif modal, bookings list, payment split, never saved)"]
 (ROOT / "clean").mkdir(exist_ok=True)
 for name, boxes in MASKS.items():
     im = Image.open(ROOT / "original" / f"{name}.png").convert("RGB")
