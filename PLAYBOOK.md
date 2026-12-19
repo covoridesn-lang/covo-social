@@ -135,3 +135,13 @@ This file is the source of truth for the weekly automated posting run. Read it i
 - Story order for a covoiturage video: trouver un trajet → liste de résultats → choix du siège → réservation confirmée. Tarif, statut de paiement, bouton payer, mode de paiement et promo sont floutés par `tools/mask_screens.py`.
 - NOT saved (prices / payment methods / promo): "Mes Réservations" list with Payer / Payer le solde, and the two "Combien payer maintenant ?" pages with the payment method. Never use them.
 - Test data in these screens: Bamba Sylla test photo, vehicle 827227. Dates are in 2027, so avoid zooming on the date.
+
+## Identity rule + daily strategy update (owner, 19 Dec 2026)
+- **The test name "Bamba Sylla" (and "Bamba Client") and the test profile photo must NEVER appear in any post, image, video frame, caption or alt text.** `tools/mask_screens.py` now blurs them automatically on every clean copy (OCR for the name, face detection and "photo left of the name" for avatars; Haar files in `tools/haar/`). Run `python3 tools/mask_screens.py <name>` to redo only one screen (a full run takes about 4 minutes). Check every rendered frame for a face or the name before scheduling. Old brand clips (`videos/brand/*`) must be checked the same way before reuse; if a frame shows the name or photo, do not use that clip.
+- **Screens by service** (new design, clean copies only, rotate so two consecutive videos never open on the same screen):
+  - Taxi (client): taxi_ou_allons_nous (Dakar addresses, first scene) → taxi_course_recherche → taxi_course_chauffeur_en_route → taxi_course_en_cours → taxi_course_evaluation.
+  - Livraison (client): livraison_moto_formulaire → livraison_details → livraison_carte_attente → livraison_suivi_chauffeur → livraison_code_acceptee.
+  - Covoiturage (client): voyage_trouver_trajet_2 → voyage_liste_resultats → voyage_sieges_selectionne → voyage_reservation_details.
+  - Partners: taxi drivers chauffeur_nouvelle_course, chauffeur_courses_liste, chauffeur_creer_voyage_*; delivery drivers livreur_nouvelle_course, livreur_itineraire, livreur_livraisons_liste (all clean copies). Partner video hook: "recevez les courses autour de vous" without any amount.
+- **Weekly mix to aim for** (7 days): 2 client Livraison, 2 client Taxi, 1 client Covoiturage, 1 partner recruitment (taxi or delivery driver, alternate), 1 light brand/community post. Each client video uses 2–3 real app screens (not 1) in the order above, then the end card with the MYFIRST code.
+- Keep Surrey (Canada) addresses out of Senegal-facing videos: start on a Dakar screen or crop the address area.
