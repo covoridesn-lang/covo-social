@@ -1,0 +1,30 @@
+"""Make price-free / payment-free copies of the app screenshots in assets/app-screens-v2/original -> clean.
+Regions are (x, y, w, h) in the 1170x2532 screenshot; each is blurred so nothing readable remains.
+PLAYBOOK rules: no prices, no payment methods, no phone numbers, PMR only for the 3 Dec event.
+Screens listed in UNSAFE have no clean copy (payment / promo screens): never use them in posts."""
+import pathlib
+from PIL import Image, ImageFilter
+ROOT = pathlib.Path(__file__).resolve().parent.parent / "assets" / "app-screens-v2"
+MASKS = {
+ "livraison_suivi_chauffeur": [(850, 2280, 290, 100)],                                  # Montant
+ "livraison_details": [(540, 1600, 260, 70), (50, 1770, 1070, 430)],                   # téléphone destinataire, bloc Paiement
+ "voyages_mes_reservations": [(890, 385, 210, 100), (820, 1105, 280, 100), (90, 1610, 1000, 100)],  # prix, bannière solde
+ "voyage_choix_sieges": [(90, 1600, 990, 90), (90, 1960, 990, 170)],                   # prix total, mode de paiement
+ "voyage_details_chauffeur": [(820, 540, 270, 100)],                                    # prix
+ "voyage_details_trajet": [(820, 2190, 270, 90)],                                       # prix
+ "voyage_resultat": [(880, 580, 220, 95)],                                              # prix
+ "voyage_recherche_vehicules": [(50, 1560, 1070, 195)],                                 # ligne Mobilité réduite (PMR)
+ "taxi_prix_vehicules_1": [(90, 1330, 990, 210), (90, 1700, 990, 220), (390, 1950, 600, 250)],   # PMR, prix, vignettes prix
+ "taxi_prix_vehicules_2": [(90, 1290, 990, 215), (90, 1660, 990, 225), (390, 1915, 600, 290)],
+ "taxi_ou_allons_nous": [(0, 2185, 1170, 20)],
+ "livraison_moto_formulaire": [(195, 1915, 480, 70)],                                   # téléphone destinataire
+}
+UNSAFE = ["taxi_paiement_promo", "livraison_paiement_promo"]
+(ROOT / "clean").mkdir(exist_ok=True)
+for name, boxes in MASKS.items():
+    im = Image.open(ROOT / "original" / f"{name}.png").convert("RGB")
+    for x, y, w, h in boxes:
+        box = (x, y, min(x + w, im.width), min(y + h, im.height))
+        im.paste(im.crop(box).filter(ImageFilter.GaussianBlur(26)), box)
+    im.save(ROOT / "clean" / f"{name}.png")
+print(len(MASKS), "clean copies;", "unsafe:", UNSAFE)

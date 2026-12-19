@@ -21,6 +21,8 @@ Spec:
 text scene: bg "dark" (hooks) or "brand" (gradient); optional kicker (pill), title (<em> = mint), icon, note, dur.
   icons: clock, car, moto, van, 4x4, box, phone, toggle, route (route needs "route": ["Dakar","Thiès","Saint-Louis"]),
          check (with "checks": ["…","…"] shows a checklist instead of an icon), none
+app scene with a NEW-DESIGN screenshot: "shot": name in assets/app-screens-v2/clean (see tools/mask_screens.py), optional "pan": [0..1, 0..1]
+  (start/end vertical position, default [0, 0.25]), "dur" (default 3.2). Use "shot" instead of "clip".
 app scene: clip = key of CLIPS below (real app screen recordings cut from the brand videos), title, optional kicker, optional dur (≤ clip length).
 end scene: line1 (white), line2 (mint), optional cta / sub (defaults depend on audience).
 Rules from PLAYBOOK.md apply: no prices, no payment methods, French "tu" voice like the brand videos.
@@ -189,7 +191,15 @@ def main(spec_path, out):
         parts = []
         for k, sc in enumerate(spec["scenes"]):
             p = f"{tmp}/p{k}.mp4"
-            if sc["type"] == "app":
+            if sc["type"] == "app" and "shot" in sc:
+                d = sc.get("dur", 3.2); a, b = sc.get("pan", [0, 0.25]); hh = h - hb
+                img = ROOT / "assets/app-screens-v2/clean" / f"{sc['shot']}.png"
+                pg = br.new_page(); hp = f"{tmp}/h{k}.png"; header_png(sc, hp, pg, fmt); pg.close()
+                ih = round(W * 2532 / 1170); mv = max(ih - hh, 0)
+                flt = (f"[0:v]scale={W}:{ih},crop={W}:{hh}:0:'({a}+({b}-{a})*t/{d})*{mv}',pad={W}:{h}:0:{hb}:color=0x071c6b[v];"
+                       f"[1:v]format=rgba,fade=in:st=0:d=0.4:alpha=1[h];[v][h]overlay=0:0:shortest=1")
+                enc(["-loop", "1", "-framerate", str(FPS), "-t", str(d), "-i", str(img), "-loop", "1", "-i", hp, "-filter_complex", flt, "-t", str(d)], p)
+            elif sc["type"] == "app":
                 src, s0, s1 = CLIPS[sc["clip"]]
                 d = min(sc.get("dur", s1 - s0), s1 - s0)
                 pg = br.new_page(); hp = f"{tmp}/h{k}.png"; header_png(sc, hp, pg, fmt); pg.close()

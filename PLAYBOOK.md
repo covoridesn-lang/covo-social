@@ -105,3 +105,10 @@ This file is the source of truth for the weekly automated posting run. Read it i
 ## After scheduling
 - Call Metricool getScheduledPosts for the week and check 7 posts × 3 networks are there at the chosen times.
 - If Metricool rejects a network (e.g. TikTok), still schedule the others and report the error.
+
+## New client-app design (screenshots from 19 Dec 2026)
+- The owner sent 17 screenshots of the client app in its new design (gradient navy→teal headers, rounded white cards, tabs Voyages / Taxi / Livraison / Compte). Originals: `assets/app-screens-v2/original/` (do NOT post these: they show prices, payment methods, phone numbers, OTP, test photo). Safe copies: `assets/app-screens-v2/clean/` (made by `tools/mask_screens.py`, which blurs prices, payment, phones and the PMR row).
+- In `tools/story.py` use an app scene with `"shot": "<name>"` (optional `"pan": [0, 0.3]`, `"dur"`) to show a new-design screen. Prefer these over the old brand-video clips (`CLIPS`) from now on, because the old recordings show the previous design.
+- Clean shots: taxi_ou_allons_nous, taxi_prix_vehicules_1/2, livraison_moto_formulaire, livraison_details, livraison_suivi_chauffeur, voyage_trouver_trajet (use voyage_recherche_vehicules), voyage_resultat, voyage_details_trajet, voyage_details_chauffeur, voyage_choix_sieges, voyages_mes_reservations. NEVER use `taxi_paiement_promo` or `livraison_paiement_promo` (payment + promo screens, no clean copy).
+- Before using a screen check the rendered frame: no amount, no Wave/Cash/Orange Money, no phone number, no PMR unless it is the 3 Dec event.
+- When the owner sends more screenshots, add them to `original/`, add masks in `tools/mask_screens.py`, re-run it, and check the clean copy visually.
