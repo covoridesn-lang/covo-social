@@ -2,7 +2,8 @@
 Regions are (x, y, w, h) in the 1170x2532 screenshot; each is blurred so nothing readable remains.
 PLAYBOOK rules: no prices, no payment methods, no phone numbers, PMR only for the 3 Dec event.
 Screens listed in UNSAFE have no clean copy (payment / promo screens): never use them in posts."""
-import pathlib
+import sys, pathlib, subprocess, csv, io, re
+import cv2, numpy as np
 from PIL import Image, ImageFilter
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "assets" / "app-screens-v2"
 MASKS = {
@@ -69,10 +70,50 @@ MASKS.update({
  "voyage_choix_vehicule": [(50, 1560, 1070, 195)],                                     # ligne PMR
  "voyage_trouver_trajet_2": [],
 })
+for k, v in {
+ # identity leftovers found by visual check (19 Dec 2026): name / test photo
+ "chauffeur_code_client": [(60, 700, 700, 140)],
+ "livreur_details_paiement": [(60, 2440, 600, 92)],
+ "taxi_course_evaluation": [(430, 860, 330, 330), (250, 1190, 670, 80)],
+}.items():
+    MASKS[k] = MASKS.get(k, []) + v
 UNSAFE = ["taxi_paiement_promo", "livraison_paiement_promo", "(client voyages: bookings list, pay-now/promo pages x2 never saved; client taxi: payment page x2 and vehicle-price screens x3 never saved; driver: cash dialog, tarif modal, bookings list, payment split, never saved)"]
 (ROOT / "clean").mkdir(exist_ok=True)
+
+# --- IDENTITY PASS (owner rule, 19 Dec 2026): the test name "Bamba" / "Sylla" and the test profile photo
+# must NEVER appear in any post. Names are found by OCR, photos by face detection (+ avatar square left of a name).
+NAME_RE = re.compile(r"bamba|sylla|bamb", re.I)
+_CASC = [cv2.CascadeClassifier(str(pathlib.Path(__file__).resolve().parent / "haar" / f)) for f in ("haarcascade_frontalface_default.xml", "haarcascade_frontalface_alt2.xml", "haarcascade_profileface.xml")]
+
+def identity_boxes(path):
+    out = []
+    base = Image.open(path).convert("RGB")
+    variants = [("o", base, "11"), ("i", Image.fromarray(255 - np.asarray(base)), "11"), ("o", base, "6")]
+    for tag, im2, psm in variants:
+        im2.resize((im2.width * 2, im2.height * 2)).save("/tmp/_ocr2x.png")
+        tsv = subprocess.run(["tesseract", "/tmp/_ocr2x.png", "-", "--psm", psm, "tsv"], capture_output=True, text=True).stdout
+        for r in csv.DictReader(io.StringIO(tsv), delimiter="\t", quoting=csv.QUOTE_NONE):
+            t = (r.get("text") or "").strip()
+            if t and NAME_RE.search(t):
+                x, y, w, h = (int(r[k]) // 2 for k in ("left", "top", "width", "height"))
+                out.append((x - 12, y - 14, w + 24, h + 28))
+                out.append((x - 12, y - 14, w + 330, h + 28))
+                if re.match(r"bamb", t, re.I):   # profile photo sits just left of / above the name
+                    out.append((max(x - 260, 0), y - 95, 250, 210))
+    g = cv2.cvtColor(cv2.imread(str(path)), cv2.COLOR_BGR2GRAY)
+    g = cv2.equalizeHist(g)
+    for c in _CASC:
+        for sf, mn in ((1.1, 4), (1.05, 3)):
+            for (x, y, w, h) in c.detectMultiScale(g, scaleFactor=sf, minNeighbors=mn, minSize=(40, 40)):
+                pad = int(w * 0.45)
+                out.append((x - pad, y - pad, w + 2 * pad, h + 2 * pad))
+    return out
+
 for name, boxes in MASKS.items():
+    if sys.argv[1:] and name not in sys.argv[1:]:
+        continue
     im = Image.open(ROOT / "original" / f"{name}.png").convert("RGB")
+    boxes = list(boxes) + [(max(x, 0), max(y, 0), w, h) for x, y, w, h in identity_boxes(ROOT / "original" / f"{name}.png")]
     for x, y, w, h in boxes:
         box = (x, y, min(x + w, im.width), min(y + h, im.height))
         im.paste(im.crop(box).filter(ImageFilter.GaussianBlur(26)), box)
