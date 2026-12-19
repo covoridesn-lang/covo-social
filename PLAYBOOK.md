@@ -112,3 +112,8 @@ This file is the source of truth for the weekly automated posting run. Read it i
 - Clean shots: taxi_ou_allons_nous, taxi_prix_vehicules_1/2, livraison_moto_formulaire, livraison_details, livraison_suivi_chauffeur, voyage_trouver_trajet (use voyage_recherche_vehicules), voyage_resultat, voyage_details_trajet, voyage_details_chauffeur, voyage_choix_sieges, voyages_mes_reservations. NEVER use `taxi_paiement_promo` or `livraison_paiement_promo` (payment + promo screens, no clean copy).
 - Before using a screen check the rendered frame: no amount, no Wave/Cash/Orange Money, no phone number, no PMR unless it is the 3 Dec event.
 - When the owner sends more screenshots, add them to `original/`, add masks in `tools/mask_screens.py`, re-run it, and check the clean copy visually.
+
+### CoVo Pro, delivery-driver app, new design (screenshots from 19 Dec 2026)
+- Clean copies in `assets/app-screens-v2/clean/` (prefix `livreur_`): livreur_nouvelle_course (demande + bouton Accepter), livreur_itineraire (trajet, colis), livreur_details_paiement (expéditeur/destinataire; paiement flouté), livreur_colis_recupere, livreur_code_otp (confirmer la livraison), livreur_livraisons_liste, livreur_zones_demande (carte des zones de demande), livreur_accueil (solde flouté).
+- Use them for partner (CoVo Pro) delivery videos with `"shot"` scenes instead of the old `livreur_app` clip. Taxi-driver screens: still waiting for the owner's screenshots; until then taxi partner videos keep the old `chauffeur_course` clip.
+- A personal money-transfer screenshot was sent by mistake in the same batch: it was NOT saved or used.

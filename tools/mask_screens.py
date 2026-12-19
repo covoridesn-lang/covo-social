@@ -17,7 +17,16 @@ MASKS = {
  "taxi_prix_vehicules_1": [(90, 1330, 990, 210), (90, 1700, 990, 220), (390, 1950, 600, 250)],   # PMR, prix, vignettes prix
  "taxi_prix_vehicules_2": [(90, 1290, 990, 215), (90, 1660, 990, 225), (390, 1915, 600, 290)],
  "taxi_ou_allons_nous": [(0, 2185, 1170, 20)],
- "livraison_moto_formulaire": [(195, 1915, 480, 70)],                                   # téléphone destinataire
+ "livraison_moto_formulaire": [(195, 1915, 480, 70)],
+ # --- CoVo Pro, delivery-driver app (19 Dec 2026) ---
+ "livreur_livraisons_liste": [(840, 780, 280, 90), (840, 1250, 280, 90)],               # prix
+ "livreur_zones_demande": [],
+ "livreur_accueil": [(48, 668, 1075, 285)],                                            # carte solde
+ "livreur_code_otp": [(0, 385, 1170, 215), (90, 930, 500, 110)],                       # montant/mode, code OTP
+ "livreur_colis_recupere": [(80, 830, 600, 60), (40, 1070, 1090, 420), (90, 1860, 900, 140)],  # téléphone, paiement, champ code
+ "livreur_details_paiement": [(80, 865, 600, 60), (80, 1295, 600, 60), (40, 1520, 1090, 460)],  # téléphones, paiement
+ "livreur_itineraire": [],
+ "livreur_nouvelle_course": [(800, 510, 300, 90), (225, 905, 500, 60), (55, 1295, 700, 160)],  # prix, téléphone, tarif                                   # téléphone destinataire
 }
 UNSAFE = ["taxi_paiement_promo", "livraison_paiement_promo"]
 (ROOT / "clean").mkdir(exist_ok=True)
