@@ -1,0 +1,68 @@
+{
+ "audience": "client",
+ "music_seed": 59,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Un colis à envoyer<br><em>de l'autre côté de Dakar…</em>",
+   "kicker": "Ça sent le vécu",
+   "icon": "box",
+   "note": "Et pas une minute pour traverser la ville.",
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Tu cherches un livreur,<br><em>tu appelles, tu attends&nbsp;?</em>",
+   "icon": "clock",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "shot": "livraison_moto_formulaire",
+   "kicker": "Sur CoVo",
+   "title": "Tu remplis <em>collecte et destinataire</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.25
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "livraison_details",
+   "kicker": "Ensuite",
+   "title": "Tu vérifies <em>les détails</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.25
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "livraison_suivi_chauffeur",
+   "kicker": "En direct",
+   "title": "Ton livreur est en route :<br><em>tu le suis</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.25
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Un livreur récupère.<br><em>Toi, tu restes tranquille.</em>",
+   "icon": "moto",
+   "dur": 3.0
+  },
+  {
+   "type": "end",
+   "line1": "Un colis à envoyer ?",
+   "line2": "Code MYFIRST",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ]
+}

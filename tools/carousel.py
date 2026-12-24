@@ -47,6 +47,14 @@ def main(spec_path, outdir):
                 still(pg, story.text_scene(sl), f)
             elif sl["type"] == "end":
                 still(pg, story.end_scene(sl, aud), f)
+            elif sl["type"] == "app" and "shot" in sl:
+                a, b = sl.get("pan", [0, 0.25]); hh = H - hb
+                img = ROOT / "assets/app-screens-v2/clean" / f"{sl['shot']}.png"
+                hp = f"{tmp}/h{i}.png"; story.header_png(sl, hp, pg, "feed")
+                ih = round(W * 2532 / 1170); mv = max(ih - hh, 0); y0 = round(a * mv)
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(img), "-i", hp, "-frames:v", "1",
+                                "-filter_complex", f"[0:v]scale={W}:{ih},crop={W}:{hh}:0:{y0},pad={W}:{H}:0:{hb}:color=0x071c6b[v];[v][1:v]overlay=0:0",
+                                "-q:v", "2", f], check=True)
             elif sl["type"] == "app":
                 src, s0, s1 = story.CLIPS[sl["clip"]]
                 t = s0 + min(sl.get("t", 1.0), s1 - s0 - 0.1)

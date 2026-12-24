@@ -1,0 +1,77 @@
+{
+ "audience": "client",
+ "music_seed": 60,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Dakar → Kaolack,<br><em>tu y vas comment ?</em>",
+   "kicker": "Retour des fêtes",
+   "icon": "route",
+   "route": [
+    "Dakar",
+    "Thiès",
+    "Kaolack"
+   ],
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Chercher une place,<br><em>appeler, négocier…</em>",
+   "icon": "phone",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "shot": "voyage_trouver_trajet_2",
+   "kicker": "Sur CoVo",
+   "title": "Tu choisis <em>ton trajet</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "voyage_liste_resultats",
+   "kicker": "Ensuite",
+   "title": "Tu vois <em>les départs</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "voyage_sieges_selectionne",
+   "kicker": "Et tu réserves",
+   "title": "Tu choisis <em>ton siège</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Dakar, Thiès,<br><em>Saint-Louis, Kaolack.</em>",
+   "icon": "route",
+   "route": [
+    "Dakar",
+    "Thiès",
+    "Saint-Louis"
+   ],
+   "dur": 3.0
+  },
+  {
+   "type": "end",
+   "line1": "Ton trajet ?",
+   "line2": "Réserve ta place",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ]
+}

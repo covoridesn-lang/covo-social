@@ -457,8 +457,12 @@ def main(src, outdir, video=False):
     with sync_playwright() as pw:
         b = pw.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": 1350})
         for p in posts:
-            pg.set_viewport_size({"width": 1080, "height": 1350})
-            pg.set_content(page(p)); pg.wait_for_timeout(300)
+            sq = p.get("size") == "square"
+            pg.set_viewport_size({"width": 1080, "height": 1080 if sq else 1350})
+            html = page(p)
+            if sq:  # 1:1 variant (Instagram + Facebook accept it)
+                html = html.replace("</head>", "<style>body{height:1080px}.wrap{padding:52px 84px 50px}h1{font-size:66px;margin-top:30px}.sub{font-size:27px;margin-top:14px}.mid{margin-top:8px}.foot{padding-top:14px}.cta{font-size:28px;padding:16px 30px}</style></head>", 1)
+            pg.set_content(html); pg.wait_for_timeout(300)
             f = out / f'{p["id"]}.jpg'  # JPEG: TikTok photo posts reject PNG
             pg.screenshot(path=str(f), type="jpeg", quality=92); print(f)
             if video:

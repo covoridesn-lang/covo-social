@@ -1,0 +1,158 @@
+[
+ {
+  "id": "2026-12-28_taxi-attente",
+  "date": "2026-12-28T10:00:00",
+  "tag": "Taxi",
+  "headline": "Ton taxi se fait attendre&nbsp;?<br><em>Vois-le arriver.</em>",
+  "sub": "Réserve dans l'app et retrouve ton chauffeur.",
+  "visual": {
+   "kind": "list",
+   "items": [
+    "Destination en quelques clics",
+    "Chauffeur trouvé",
+    "Appel ou message"
+   ]
+  },
+  "fbig_format": "feed_video",
+  "hook": "Ton taxi devait arriver il y a 10 minutes…",
+  "text": "Ton taxi devait arriver il y a 10 minutes… et tu ne sais même pas où il est 😩\n\nSur CoVo, tu entres ta destination, l'app cherche ton chauffeur, et une fois trouvé tu peux l'appeler ou lui écrire. Le prix s'affiche avant de réserver.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Taxi #Dakar #Sénégal\n\nÇa t'est déjà arrivé ? Raconte en commentaire 👇\n🔔 Abonne-toi à @covoride pour ne rien rater",
+  "text_fb": "Ton taxi devait arriver il y a 10 minutes… et tu ne sais même pas où il est 😩\n\nSur CoVo, tu entres ta destination, l'app cherche ton chauffeur, et une fois trouvé tu peux l'appeler ou lui écrire. Le prix s'affiche avant de réserver.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2026-12-28_taxi-attente\n\n#COVO #Taxi #Dakar #Sénégal\n\nÇa t'est déjà arrivé ? Raconte en commentaire 👇\n👍 Abonne-toi à la page CoVo",
+  "scene": "taxi",
+  "cta": "Télécharge CoVo",
+  "footnote": "Réserve sur<br><b>covoride.com</b>"
+ },
+ {
+  "id": "2026-12-29_livraison-colis-cousine",
+  "date": "2026-12-29T10:00:00",
+  "tag": "Livraison",
+  "headline": "Un colis à envoyer&nbsp;?<br><em>Un livreur vient.</em>",
+  "sub": "Tu commandes, tu suis ton livreur.",
+  "visual": {
+   "kind": "list",
+   "items": [
+    "Collecte et destinataire",
+    "Détails vérifiés",
+    "Suivi du livreur"
+   ]
+  },
+  "fbig_format": "reel",
+  "hook": "Un colis à envoyer de l'autre côté de Dakar…",
+  "text": "Un colis à envoyer de l'autre côté de Dakar… et pas une minute pour traverser la ville 📦\n\nSur CoVo, tu remplis la collecte et le destinataire, un livreur vient récupérer, et tu suis son trajet dans l'app.\n\n🎁 1re commande : -10 % avec le code MYFIRST.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Livraison #Dakar #Sénégal\n\nTu envoies quoi en ce moment ? 👇\n🔔 Abonne-toi à @covoride pour ne rien rater",
+  "text_fb": "Un colis à envoyer de l'autre côté de Dakar… et pas une minute pour traverser la ville 📦\n\nSur CoVo, tu remplis la collecte et le destinataire, un livreur vient récupérer, et tu suis son trajet dans l'app.\n\n🎁 1re commande : -10 % avec le code MYFIRST.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2026-12-29_livraison-colis-cousine\n\n#COVO #Livraison #Dakar #Sénégal\n\nTu envoies quoi en ce moment ? 👇\n👍 Abonne-toi à la page CoVo",
+  "scene": "delivery",
+  "cta": "Télécharge CoVo",
+  "footnote": "Livraison sur<br><b>covoride.com</b>"
+ },
+ {
+  "id": "2026-12-30_covoiturage-kaolack",
+  "date": "2026-12-30T10:00:00",
+  "tag": "Covoiturage",
+  "headline": "Dakar, Thiès, Kaolack…<br><em>Ta place t'attend.</em>",
+  "sub": "Choisis ton trajet et réserve depuis l'app.",
+  "visual": {
+   "kind": "cities",
+   "items": [
+    "Dakar",
+    "Thiès",
+    "Saint-Louis",
+    "Kaolack"
+   ]
+  },
+  "fbig_format": "image",
+  "hook": "Dakar → Kaolack, tu y vas comment ?",
+  "text": "Retour des fêtes : Dakar, Thiès, Saint-Louis, Kaolack 🚗\n\nSur CoVo, tu choisis ton trajet, tu vois les départs, tu choisis ton siège et tu réserves ta place depuis l'app.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Covoiturage #Kaolack #Sénégal\n\nTu rentres vers quelle ville ? 👇\n🔔 Abonne-toi à @covoride pour ne rien rater",
+  "text_fb": "Retour des fêtes : Dakar, Thiès, Saint-Louis, Kaolack 🚗\n\nSur CoVo, tu choisis ton trajet, tu vois les départs, tu choisis ton siège et tu réserves ta place depuis l'app.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2026-12-30_covoiturage-kaolack\n\n#COVO #Covoiturage #Kaolack #Sénégal\n\nTu rentres vers quelle ville ? 👇\n👍 Abonne-toi à la page CoVo",
+  "scene": "map",
+  "size": "square",
+  "cta": "Télécharge CoVo",
+  "footnote": "Réserve sur<br><b>covoride.com</b>"
+ },
+ {
+  "id": "2026-12-31_taxi-reveillon",
+  "date": "2026-12-31T10:00:00",
+  "tag": "Taxi",
+  "headline": "Réveillon&nbsp;:<br><em>laisse le volant.</em>",
+  "sub": "Réserve ton taxi dans l'app.",
+  "visual": {
+   "kind": "list",
+   "items": [
+    "Destination en quelques clics",
+    "Chauffeur trouvé",
+    "Course notée à l'arrivée"
+   ]
+  },
+  "fbig_format": "reel",
+  "hook": "Ce soir, c'est le Réveillon. Tu rentres comment ?",
+  "text": "Ce soir, c'est le Réveillon 🎆 Tu rentres comment ?\n\nSur CoVo, tu réserves ton taxi depuis l'app, ton chauffeur est trouvé en quelques instants, et le prix s'affiche avant de réserver. Rentre bien, en confiance.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Taxi #Réveillon #Sénégal\n\nTu fêtes où ce soir ? 👇\n🔔 Abonne-toi à @covoride pour ne rien rater",
+  "text_fb": "Ce soir, c'est le Réveillon 🎆 Tu rentres comment ?\n\nSur CoVo, tu réserves ton taxi depuis l'app, ton chauffeur est trouvé en quelques instants, et le prix s'affiche avant de réserver. Rentre bien, en confiance.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2026-12-31_taxi-reveillon\n\n#COVO #Taxi #Réveillon #Sénégal\n\nTu fêtes où ce soir ? 👇\n👍 Abonne-toi à la page CoVo",
+  "scene": "taxi",
+  "cta": "Télécharge CoVo",
+  "footnote": "Réserve sur<br><b>covoride.com</b>"
+ },
+ {
+  "id": "2027-01-01_bonne-annee",
+  "date": "2027-01-01T10:00:00",
+  "tag": "CoVo",
+  "headline": "Bonne année 2027&nbsp;!<br><em>On roule avec toi.</em>",
+  "sub": "Taxi, livraison, covoiturage : tout est dans l'app.",
+  "visual": {
+   "kind": "list",
+   "items": [
+    "Taxi",
+    "Livraison",
+    "Covoiturage"
+   ]
+  },
+  "fbig_format": "image",
+  "hook": "Bonne année 2027 !",
+  "text": "Bonne année 2027 à toute la communauté CoVo 🎉\n\nMerci d'être là. En 2027, on continue : taxi, livraison et covoiturage dans une seule app.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #BonneAnnée #2027 #Sénégal\n\nC'est quoi ta résolution 2027 ? 👇\n🔔 Abonne-toi à @covoride pour ne rien rater",
+  "text_fb": "Bonne année 2027 à toute la communauté CoVo 🎉\n\nMerci d'être là. En 2027, on continue : taxi, livraison et covoiturage dans une seule app.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2027-01-01_bonne-annee\n\n#COVO #BonneAnnée #2027 #Sénégal\n\nC'est quoi ta résolution 2027 ? 👇\n👍 Abonne-toi à la page CoVo",
+  "scene": "list",
+  "cta": "Télécharge CoVo",
+  "footnote": "Télécharge sur<br><b>covoride.com</b>"
+ },
+ {
+  "id": "2027-01-02_livraison-suivi",
+  "date": "2027-01-02T10:00:00",
+  "tag": "Livraison",
+  "headline": "« Il arrive quand,<br><em>mon livreur&nbsp;? »</em>",
+  "sub": "Sur CoVo, tu le vois en direct.",
+  "visual": {
+   "kind": "list",
+   "items": [
+    "Commande en quelques clics",
+    "Livreur en route",
+    "Suivi en direct"
+   ]
+  },
+  "fbig_format": "square_video",
+  "hook": "« Il arrive quand, mon livreur ? »",
+  "text": "« Il arrive quand, mon livreur ? » Tu l'as déjà dit, avoue 😅\n\nSur CoVo, tu commandes ta livraison en quelques clics, un livreur vient, et tu suis son trajet en direct dans l'app.\n\n🎁 1re commande : -10 % avec le code MYFIRST.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Livraison #Dakar #Sénégal\n\nTu as déjà attendu un livreur sans rien voir ? 👇\n🔔 Abonne-toi à @covoride pour ne rien rater",
+  "text_fb": "« Il arrive quand, mon livreur ? » Tu l'as déjà dit, avoue 😅\n\nSur CoVo, tu commandes ta livraison en quelques clics, un livreur vient, et tu suis son trajet en direct dans l'app.\n\n🎁 1re commande : -10 % avec le code MYFIRST.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2027-01-02_livraison-suivi\n\n#COVO #Livraison #Dakar #Sénégal\n\nTu as déjà attendu un livreur sans rien voir ? 👇\n👍 Abonne-toi à la page CoVo",
+  "scene": "delivery",
+  "cta": "Télécharge CoVo",
+  "footnote": "Livraison sur<br><b>covoride.com</b>"
+ },
+ {
+  "id": "2027-01-03_chauffeurs-voyage",
+  "date": "2027-01-03T10:00:00",
+  "tag": "Chauffeurs",
+  "headline": "Dakar–Kaolack<br><em>à moitié vide&nbsp;?</em>",
+  "sub": "Remplis tes places avec CoVo Pro.",
+  "visual": {
+   "kind": "list",
+   "items": [
+    "Crée ton voyage",
+    "Ouvre tes places",
+    "Suis tes réservations"
+   ]
+  },
+  "fbig_format": "carousel",
+  "hook": "Tu fais Dakar–Kaolack à moitié vide ?",
+  "text": "Tu fais Dakar–Kaolack à moitié vide ? 🚗\n\nAvec CoVo Pro, tu crées ton voyage, tu ouvres tes places et tu suis les réservations dans l'app. Aucun solde initial n'est demandé pour recevoir des courses.\n\n👉 Inscris-toi sur CoVo Pro, lien dans la bio (partners.covoride.com)\n\n#COVO #Chauffeur #Voyage #Sénégal\n\nTu fais quel trajet le plus souvent ? 👇\n🔔 Abonne-toi à @covoride pour ne rien rater",
+  "text_fb": "Tu fais Dakar–Kaolack à moitié vide ? 🚗\n\nAvec CoVo Pro, tu crées ton voyage, tu ouvres tes places et tu suis les réservations dans l'app. Aucun solde initial n'est demandé pour recevoir des courses.\n\n👉 Télécharge CoVo Pro et inscris-toi : https://partners.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2027-01-03_chauffeurs-voyage\n\n#COVO #Chauffeur #Voyage #Sénégal\n\nTu fais quel trajet le plus souvent ? 👇\n👍 Abonne-toi à la page CoVo",
+  "scene": "driver",
+  "cta": "Rejoins CoVo Pro",
+  "footnote": "Inscris-toi sur<br><b>partners.covoride.com</b>"
+ }
+]

@@ -1,0 +1,76 @@
+{
+ "audience": "partner",
+ "music_seed": 33,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Tu fais Dakar–Kaolack<br><em>à moitié vide ?</em>",
+   "kicker": "Chauffeurs",
+   "icon": "route",
+   "route": [
+    "Dakar",
+    "Thiès",
+    "Kaolack"
+   ],
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Remplis tes places<br><em>avec CoVo Pro.</em>",
+   "icon": "car",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "shot": "chauffeur_creer_voyage_itineraire",
+   "kicker": "Dans CoVo Pro",
+   "title": "Tu crées <em>ton voyage</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "chauffeur_creer_voyage_plan_sieges",
+   "kicker": "Ensuite",
+   "title": "Tu ouvres <em>tes places</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "chauffeur_creer_voyage_bagages",
+   "kicker": "Et c'est parti",
+   "title": "Tu choisis <em>les bagages</em>",
+   "dur": 3.2,
+   "pan": [
+    0.3,
+    0.6
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Aucun solde initial.<br><em>Tu roules à ton rythme.</em>",
+   "checks": [
+    "Tu crées tes voyages",
+    "Aucun solde initial",
+    "Tu roules à ton rythme"
+   ],
+   "dur": 3.4
+  },
+  {
+   "type": "end",
+   "line1": "Chauffeur de voyage ?",
+   "line2": "Rejoins CoVo Pro",
+   "sub": "CoVo Pro · Abonne-toi à @covoride"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "audience": "client",
+ "music_seed": 32,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "« Il arrive quand,<br><em>mon livreur ? »</em>",
+   "kicker": "POV",
+   "icon": "moto",
+   "note": "Tu l'as déjà dit, avoue.",
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Tu attends,<br><em>sans rien voir.</em>",
+   "icon": "clock",
+   "dur": 2.6
+  },
+  {
+   "type": "app",
+   "shot": "livraison_suivi_chauffeur",
+   "kicker": "En direct",
+   "title": "Sur CoVo, tu <em>vois ton livreur</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.25
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "livraison_moto_formulaire",
+   "kicker": "Facile",
+   "title": "Tu commandes <em>en quelques clics</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.25
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Un livreur vient.<br><em>Tu suis le trajet.</em>",
+   "icon": "moto",
+   "dur": 3.0
+  },
+  {
+   "type": "end",
+   "line1": "Ta 1re livraison ?",
+   "line2": "Code MYFIRST",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ]
+}

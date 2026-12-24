@@ -1,0 +1,68 @@
+{
+ "audience": "client",
+ "music_seed": 31,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Bonne année<br><em>2027 !</em>",
+   "kicker": "CoVo",
+   "icon": "none",
+   "note": "Merci d'être là, on roule avec toi.",
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Taxi, livraison,<br><em>covoiturage.</em>",
+   "icon": "car",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "shot": "taxi_ou_allons_nous",
+   "kicker": "Taxi",
+   "title": "Un taxi <em>en quelques clics</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "livraison_moto_formulaire",
+   "kicker": "Livraison",
+   "title": "Une livraison <em>depuis chez toi</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.25
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "voyage_trouver_trajet_2",
+   "kicker": "Covoiturage",
+   "title": "Un trajet <em>entre les villes</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Dis-nous :<br><em>ta résolution 2027 ?</em>",
+   "icon": "none",
+   "dur": 3.0
+  },
+  {
+   "type": "end",
+   "line1": "Bonne année 2027",
+   "line2": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour"
+  }
+ ]
+}

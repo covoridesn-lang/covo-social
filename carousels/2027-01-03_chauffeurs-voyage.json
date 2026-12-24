@@ -1,0 +1,61 @@
+{
+ "audience": "partner",
+ "slides": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "kicker": "Chauffeurs",
+   "title": "Tu fais Dakar–Kaolack<br><em>à moitié vide ?</em>",
+   "icon": "car",
+   "note": "Glisse pour voir comment ça marche →"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "kicker": "CoVo Pro",
+   "title": "Ton voyage,<br><em>en 3 étapes.</em>",
+   "checks": [
+    "Crée ton voyage",
+    "Ouvre tes places",
+    "Suis tes réservations"
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "chauffeur_creer_voyage_itineraire",
+   "kicker": "Dans CoVo Pro",
+   "title": "Tu crées <em>ton voyage</em>",
+   "pan": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "chauffeur_creer_voyage_plan_sieges",
+   "kicker": "Ensuite",
+   "title": "Tu ouvres <em>tes places</em>",
+   "pan": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "kicker": "CoVo Pro",
+   "title": "Roule à ton rythme,<br><em>sans solde initial.</em>",
+   "checks": [
+    "Tu crées tes voyages",
+    "Aucun solde initial",
+    "Tu roules à ton rythme"
+   ]
+  },
+  {
+   "type": "end",
+   "line1": "Chauffeur de voyage ?",
+   "line2": "Rejoins CoVo Pro",
+   "sub": "CoVo Pro · Abonne-toi à @covoride"
+  }
+ ]
+}

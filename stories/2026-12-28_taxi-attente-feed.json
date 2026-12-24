@@ -1,0 +1,69 @@
+{
+ "audience": "client",
+ "music_seed": 58,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Ton taxi devait arriver<br><em>il y a 10 minutes…</em>",
+   "kicker": "POV",
+   "icon": "clock",
+   "note": "Et tu ne sais même pas où il est.",
+   "dur": 3.4
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Tu appelles.<br><em>Tu rappelles.</em>",
+   "icon": "phone",
+   "dur": 2.6
+  },
+  {
+   "type": "app",
+   "shot": "taxi_ou_allons_nous",
+   "kicker": "Sur CoVo",
+   "title": "Tu choisis ta <em>destination</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "taxi_course_recherche",
+   "kicker": "Ensuite",
+   "title": "CoVo cherche <em>ton chauffeur</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "taxi_course_chauffeur_en_route",
+   "kicker": "Et voilà",
+   "title": "Chauffeur trouvé :<br><em>appelle-le ou écris-lui</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Plus d'attente<br><em>dans le flou.</em>",
+   "icon": "car",
+   "dur": 2.8
+  },
+  {
+   "type": "end",
+   "line1": "Ton taxi, simple",
+   "line2": "Télécharge CoVo",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ],
+ "format": "feed"
+}

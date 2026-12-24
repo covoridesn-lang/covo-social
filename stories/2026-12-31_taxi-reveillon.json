@@ -1,0 +1,68 @@
+{
+ "audience": "client",
+ "music_seed": 61,
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Ce soir, c'est le Réveillon.<br><em>Tu rentres comment ?</em>",
+   "kicker": "31 décembre",
+   "icon": "clock",
+   "note": "Pas question de prendre le volant fatigué.",
+   "dur": 3.6
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Laisse le volant<br><em>à quelqu'un d'autre.</em>",
+   "icon": "car",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "shot": "taxi_ou_allons_nous",
+   "kicker": "Sur CoVo",
+   "title": "Tu entres <em>ta destination</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "taxi_course_chauffeur_en_route",
+   "kicker": "Quelques instants",
+   "title": "Ton chauffeur<br><em>est trouvé</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "taxi_course_evaluation",
+   "kicker": "À l'arrivée",
+   "title": "Tu <em>notes</em> ta course",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Bonne soirée,<br><em>rentre en confiance.</em>",
+   "icon": "car",
+   "dur": 3.0
+  },
+  {
+   "type": "end",
+   "line1": "Rentre bien ce soir",
+   "line2": "Télécharge CoVo",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ]
+}
