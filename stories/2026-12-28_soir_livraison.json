@@ -1,0 +1,52 @@
+{
+ "audience": "client",
+ "format": "reel",
+ "music_seed": 40,
+ "title": "« J'arrive dans 5 minutes » … depuis une heure",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "« J'arrive dans<br>5 minutes »<br><em>…depuis une heure.</em>",
+   "icon": "clock",
+   "dur": 3.2,
+   "kicker": "Galères de Dakar"
+  },
+  {
+   "type": "app",
+   "shot": "livraison_moto_formulaire",
+   "kicker": "Sur CoVo",
+   "title": "Tu remplis <em>la collecte</em>",
+   "pan": [
+    0,
+    0.3
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "app",
+   "shot": "livraison_moto_formulaire",
+   "kicker": "Sur CoVo",
+   "title": "Puis <em>le destinataire</em>",
+   "pan": [
+    0.5,
+    0.9
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Tu suis ton livreur<br><em>dans l'app.</em>",
+   "icon": "moto",
+   "dur": 3
+  },
+  {
+   "type": "end",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour",
+   "line1": "Ça t'est arrivé ?",
+   "line2": "Raconte en commentaire 👇"
+  }
+ ]
+}

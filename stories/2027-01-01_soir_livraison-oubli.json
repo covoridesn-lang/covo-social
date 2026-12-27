@@ -1,0 +1,53 @@
+{
+ "audience": "client",
+ "format": "reel",
+ "music_seed": 44,
+ "title": "1er janvier : tu as oublié tes clés chez ta tante",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Tes clés sont restées<br><em>chez ta tante.</em>",
+   "icon": "box",
+   "dur": 3.2,
+   "kicker": "1er janvier",
+   "note": "À l'autre bout de Dakar."
+  },
+  {
+   "type": "app",
+   "shot": "livraison_moto_formulaire",
+   "kicker": "Sur CoVo",
+   "title": "Tu remplis <em>la collecte</em>",
+   "pan": [
+    0,
+    0.3
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "app",
+   "shot": "livraison_moto_formulaire",
+   "kicker": "Sur CoVo",
+   "title": "Et <em>qui reçoit</em>",
+   "pan": [
+    0.5,
+    0.9
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Reste chez toi.<br><em>Un livreur y va.</em>",
+   "icon": "moto",
+   "dur": 3
+  },
+  {
+   "type": "end",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour",
+   "line1": "Tu as oublié quoi ?",
+   "line2": "Dis-nous 👇"
+  }
+ ]
+}

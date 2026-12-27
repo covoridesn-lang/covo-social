@@ -1,0 +1,64 @@
+{
+ "audience": "client",
+ "format": "reel",
+ "music_seed": 45,
+ "title": "Tu négocies encore le prix du taxi ?",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "« C'est combien ? »<br><em>« Ah non, c’est trop&nbsp;!&nbsp;»</em>",
+   "icon": "car",
+   "dur": 3.2,
+   "kicker": "POV",
+   "note": "La négociation au bord de la route."
+  },
+  {
+   "type": "app",
+   "shot": "taxi_ou_allons_nous",
+   "kicker": "Sur CoVo",
+   "title": "Tu entres <em>ta destination</em>",
+   "pan": [
+    0,
+    0.2
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "app",
+   "shot": "taxi_ou_allons_nous",
+   "kicker": "Sur CoVo",
+   "title": "Le prix s'affiche <em>avant</em>",
+   "pan": [
+    0.4,
+    0.8
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "app",
+   "shot": "taxi_course_chauffeur_en_route",
+   "kicker": "Sur CoVo",
+   "title": "Chauffeur trouvé, <em>tu l'appelles</em>",
+   "pan": [
+    0.8,
+    1
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Tu vois le prix<br><em>avant de réserver.</em>",
+   "icon": "car",
+   "dur": 3
+  },
+  {
+   "type": "end",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour",
+   "line1": "Team négociation ?",
+   "line2": "Réponds en commentaire 👇"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "audience": "client",
+ "format": "reel",
+ "music_seed": 41,
+ "title": "Tu as promis à ta mère d'être là pour les fêtes",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Tu as promis à ta mère<br><em>d'être là pour les fêtes…</em>",
+   "icon": "none",
+   "dur": 3.2,
+   "kicker": "POV",
+   "note": "Et tu n'as toujours rien réservé."
+  },
+  {
+   "type": "app",
+   "shot": "voyage_trouver_trajet_2",
+   "kicker": "Sur CoVo",
+   "title": "Tu choisis <em>ton trajet</em>",
+   "pan": [
+    0,
+    0.25
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "app",
+   "shot": "voyage_liste_resultats",
+   "kicker": "Sur CoVo",
+   "title": "Tu vois <em>les départs</em>",
+   "pan": [
+    0,
+    0.1
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "app",
+   "shot": "voyage_sieges_selectionne",
+   "kicker": "Sur CoVo",
+   "title": "Tu choisis <em>ton siège</em>",
+   "pan": [
+    0.2,
+    0.6
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Place réservée.<br><em>Maman est rassurée.</em>",
+   "icon": "route",
+   "dur": 3,
+   "route": [
+    "Dakar",
+    "Saint-Louis"
+   ]
+  },
+  {
+   "type": "end",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour",
+   "line1": "Tu rentres où ?",
+   "line2": "Dis ta ville 👇"
+  }
+ ]
+}

@@ -7,6 +7,12 @@ This file is the source of truth for the weekly automated posting run. Read it i
 - **One post per day** (main slot, default 10:00 Dakar). No 18:00 evening video. Each main post is acquisition-led and ends with a follow line.
 - Week files hold `text` (Instagram + TikTok, "lien dans la bio") and `text_fb` (Facebook, tagged UTM link).
 
+## Frequency (owner, 27 Dec 2026 — overrides every older line about posts per day)
+- **TikTok: 2 videos a day**, 10:00 and 18:00 Dakar. TikTok is where the owner sees the most traction; goal = followers. The 18:00 video is TikTok only, with a hook and angle different from the 10:00 one, follow end card. Specs in `posts/<monday>_tiktok-soir.json` + `stories/<date>_soir_<topic>.json`. New-design screens only, `thumbnailOffset` 1500.
+- **Facebook: 4 posts a week** (Monday, Thursday, Friday, Sunday, 10:00; 4 is Claude's default, the owner asked for less without giving a number). Keep a mix of video, image and carousel.
+- **Instagram: 1 post a day**, unchanged.
+- Queue limit is 10 per channel, so TikTok holds 5 days at most. The scheduled task runs Thursday (full run) and Monday (top-up: only schedules already-committed posts).
+
 ## Where things go
 - Pages: Facebook **CoVo**, Instagram **@covoride**, TikTok **@covoride**, all through Metricool (brand "CoVo", blogId `8405875`).
 - One post per day, default **10:00 Africa/Dakar**; adjusted each week from Metricool best times (see below).

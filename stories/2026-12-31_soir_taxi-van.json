@@ -1,0 +1,65 @@
+{
+ "audience": "client",
+ "format": "reel",
+ "music_seed": 43,
+ "title": "Réveillon : vous êtes 6 et un seul taxi",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Vous êtes 6…<br><em>et un seul taxi.</em>",
+   "icon": "car",
+   "dur": 3.2,
+   "kicker": "Réveillon",
+   "note": "« On se serre un peu ? »"
+  },
+  {
+   "type": "app",
+   "shot": "taxi_ou_allons_nous",
+   "kicker": "Sur CoVo",
+   "title": "Tu entres <em>ta destination</em>",
+   "pan": [
+    0,
+    0.2
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "app",
+   "shot": "taxi_ou_allons_nous",
+   "kicker": "Sur CoVo",
+   "title": "Tu choisis <em>ton véhicule</em>",
+   "pan": [
+    0.4,
+    0.8
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "app",
+   "shot": "taxi_course_chauffeur_en_route",
+   "kicker": "Sur CoVo",
+   "title": "Chauffeur trouvé, <em>tu l'appelles</em>",
+   "pan": [
+    0.8,
+    1
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "À plusieurs ?<br><em>Prends un Van.</em>",
+   "icon": "van",
+   "dur": 3,
+   "note": "Luxe, ComfortX, Berline, 4x4 ou Van."
+  },
+  {
+   "type": "end",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour",
+   "line1": "Bon réveillon !",
+   "line2": "Tag ta bande 👇"
+  }
+ ]
+}

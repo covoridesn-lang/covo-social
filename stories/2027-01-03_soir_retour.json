@@ -1,0 +1,68 @@
+{
+ "audience": "client",
+ "format": "reel",
+ "music_seed": 46,
+ "title": "« T'es où ? » : le retour des fêtes",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "« T'es où ? »<br><em>« T'es où ? »<br>« T'es où ?? »</em>",
+   "icon": "phone",
+   "dur": 3.4,
+   "kicker": "Dimanche soir",
+   "note": "Ta famille, à chaque retour."
+  },
+  {
+   "type": "app",
+   "shot": "voyage_trouver_trajet_2",
+   "kicker": "Sur CoVo",
+   "title": "Tu choisis <em>ton trajet</em>",
+   "pan": [
+    0,
+    0.25
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "app",
+   "shot": "voyage_liste_resultats",
+   "kicker": "Sur CoVo",
+   "title": "Tu vois <em>les départs</em>",
+   "pan": [
+    0,
+    0.1
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "app",
+   "shot": "voyage_sieges_selectionne",
+   "kicker": "Sur CoVo",
+   "title": "Tu choisis <em>ton siège</em>",
+   "pan": [
+    0.2,
+    0.6
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Retour à Dakar<br><em>bien organisé.</em>",
+   "icon": "route",
+   "dur": 3,
+   "route": [
+    "Kaolack",
+    "Dakar"
+   ]
+  },
+  {
+   "type": "end",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour",
+   "line1": "Tu rentres d'où ?",
+   "line2": "Dis ta ville 👇"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "audience": "partner",
+ "format": "reel",
+ "music_seed": 42,
+ "title": "Chauffeur : tu pars avec des places vides ?",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Tu pars à Kaolack<br><em>avec des places vides…</em>",
+   "icon": "car",
+   "dur": 3.2,
+   "kicker": "POV · Chauffeur"
+  },
+  {
+   "type": "app",
+   "shot": "chauffeur_creer_voyage_itineraire",
+   "kicker": "Avec CoVo Pro",
+   "title": "Tu crées <em>ton voyage</em>",
+   "pan": [
+    0,
+    0.25
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "app",
+   "shot": "chauffeur_creer_voyage_plan_sieges",
+   "kicker": "Avec CoVo Pro",
+   "title": "Tu ouvres <em>tes places</em>",
+   "pan": [
+    0,
+    0.25
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "app",
+   "shot": "chauffeur_creer_voyage_bagages",
+   "kicker": "Avec CoVo Pro",
+   "title": "Tu précises <em>les bagages</em>",
+   "pan": [
+    0,
+    0.25
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "end",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour",
+   "line1": "Chauffeur ?",
+   "line2": "Tag un collègue 👇"
+  }
+ ]
+}
