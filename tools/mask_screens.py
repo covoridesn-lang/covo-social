@@ -18,7 +18,7 @@ MASKS = {
  "taxi_prix_vehicules_1": [(90, 1330, 990, 210), (90, 1700, 990, 220), (390, 1950, 600, 250)],   # PMR, prix, vignettes prix
  "taxi_prix_vehicules_2": [(90, 1290, 990, 215), (90, 1660, 990, 225), (390, 1915, 600, 290)],
  "taxi_ou_allons_nous": [(0, 2185, 1170, 20)],
- "livraison_moto_formulaire": [(195, 1915, 480, 70)],
+ "livraison_moto_formulaire": [(195, 1915, 480, 70), (190, 1735, 520, 60)],   # téléphone, nom destinataire "Test"
  # --- CoVo Pro, delivery-driver app (19 Dec 2026) ---
  "livreur_livraisons_liste": [(840, 780, 280, 90), (840, 1250, 280, 90)],               # prix
  "livreur_zones_demande": [],
