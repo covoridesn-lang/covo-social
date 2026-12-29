@@ -15,7 +15,7 @@
   },
   {
    "type": "app",
-   "shot": "voyage_trouver_trajet_2",
+   "shot": "voyage_trouver_trajet_2_retour",
    "kicker": "Sur CoVo",
    "title": "Tu choisis <em>ton trajet</em>",
    "pan": [
@@ -26,7 +26,7 @@
   },
   {
    "type": "app",
-   "shot": "voyage_liste_resultats",
+   "shot": "voyage_liste_resultats_retour",
    "kicker": "Sur CoVo",
    "title": "Tu vois <em>les départs</em>",
    "pan": [

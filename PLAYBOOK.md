@@ -13,6 +13,14 @@ This file is the source of truth for the weekly automated posting run. Read it i
 - **Instagram: 1 post a day**, unchanged.
 - Queue limit is 10 per channel, so TikTok holds 5 days at most. The scheduled task runs Thursday (full run) and Monday (top-up: only schedules already-committed posts).
 
+## Real examples only (owner, 29 Dec 2026)
+
+Never publish the test input typed into the app screenshots (itineraries, addresses, names, phones, plates, codes, photos, prices). Always use realistic, real-life Senegalese examples.
+
+- App screens come ONLY from `assets/app-screens-v2/real/`, built by `tools/localize_screens.py`. Never use `original/`, `clean/` or the old `CLIPS` brand-video recordings.
+- A screen missing from `real/` must first be added to `localize_screens.py` (repaint every test field), then checked by eye at full size.
+- Current examples: client Awa Ndiaye, drivers Moussa Diop / Ibrahima Fall, recipient Fatou Sarr, Marché Sandaga → Sacré-Cœur 3, trips Dakar ↔ Saint-Louis / Kaolack. Vary them over time, keeping them plausible, and keep dates in the future of the post date.
+
 ## Where things go
 - Pages: Facebook **CoVo**, Instagram **@covoride**, TikTok **@covoride**, all through Metricool (brand "CoVo", blogId `8405875`).
 - One post per day, default **10:00 Africa/Dakar**; adjusted each week from Metricool best times (see below).

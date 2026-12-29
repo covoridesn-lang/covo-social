@@ -24,7 +24,7 @@
   },
   {
    "type": "app",
-   "shot": "voyage_trouver_trajet_2",
+   "shot": "voyage_trouver_trajet_2_kaolack",
    "kicker": "Sur CoVo",
    "title": "Tu choisis <em>ton trajet</em>",
    "dur": 3.2,
@@ -35,7 +35,7 @@
   },
   {
    "type": "app",
-   "shot": "voyage_liste_resultats",
+   "shot": "voyage_liste_resultats_kaolack",
    "kicker": "Ensuite",
    "title": "Tu vois <em>les départs</em>",
    "dur": 3.2,

@@ -49,7 +49,7 @@ def main(spec_path, outdir):
                 still(pg, story.end_scene(sl, aud), f)
             elif sl["type"] == "app" and "shot" in sl:
                 a, b = sl.get("pan", [0, 0.25]); hh = H - hb
-                img = ROOT / "assets/app-screens-v2/clean" / f"{sl['shot']}.png"
+                img = ROOT / "assets/app-screens-v2/real" / f"{sl['shot']}.png"
                 hp = f"{tmp}/h{i}.png"; story.header_png(sl, hp, pg, "feed")
                 ih = round(W * 2532 / 1170); mv = max(ih - hh, 0); y0 = round(a * mv)
                 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(img), "-i", hp, "-frames:v", "1",
