@@ -159,3 +159,6 @@ Never publish the test input typed into the app screenshots (itineraries, addres
   - Partners: taxi drivers chauffeur_nouvelle_course, chauffeur_courses_liste, chauffeur_creer_voyage_*; delivery drivers livreur_nouvelle_course, livreur_itineraire, livreur_livraisons_liste (all clean copies). Partner video hook: "recevez les courses autour de vous" without any amount.
 - **Weekly mix to aim for** (7 days): 2 client Livraison, 2 client Taxi, 1 client Covoiturage, 1 partner recruitment (taxi or delivery driver, alternate), 1 light brand/community post. Each client video uses 2–3 real app screens (not 1) in the order above, then the end card with the MYFIRST code.
 - Keep Surrey (Canada) addresses out of Senegal-facing videos: start on a Dakar screen or crop the address area.
+
+## Facebook cover (owner approved, 29 Dec 2026)
+The live cover is the illustrated one: `python3 tools/fb_cover_illustrated.py`. The owner chose this drawn style, matching the feed posts, over photo covers. After any cover change, hide the automatic "updated their cover photo" post (Page activity log > ... > Hide from Page).
