@@ -34,15 +34,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 W, H, FPS, XF = 1080, 1920, 30, 0.3
 B = "videos/brand/"
 # Real app recordings inside the owner's brand videos: (file, start, end). Header area (top ~360 px) is covered by our own header.
-CLIPS = {
-    "covoiturage_reserver": (B + "CoVo_Reel1_Covoiturage_Fetes.mp4", 7.0, 13.6),     # trajet → date → départs → place réservée
-    "livraison_commander": (B + "CoVo_Reel2_Livraison_POV.mp4", 8.2, 11.8),          # services moto/voiture → formulaire collecte/destinataire
-    "taxi_reserver": (B + "CoVo_Reel3_Taxi_Vehicules.mp4", 15.2, 19.6),              # où allons-nous → type de véhicule → demande envoyée
-    "livreur_app": (B + "CoVo_Partenaires_Livraison_Moto_Voiture.mp4", 7.6, 13.0),   # CoVo Pro livreur: en ligne, mes livraisons
-    "chauffeur_course": (B + "CoVo_Partenaires_Taxi.mp4", 7.4, 12.2),                # nouvelle course → tarif (flouté) → course acceptée
-    "voyage_creer": (B + "CoVo_Partenaires_Voyage.mp4", 9.3, 16.4),                  # créer un voyage, plan de sièges
-    "voyage_bagages": (B + "CoVo_Partenaires_Voyage.mp4", 16.4, 21.0),               # bagages autorisés → voyage publié
-}
+CLIPS = {}  # old brand-video recordings show test data: banned (owner, 29 Dec 2026)
 HEADER_H = 360
 # Output formats. "reel" = 9:16 (TikTok, Reels); "feed" = 4:5 and "square" = 1:1 for Facebook/Instagram feed video posts.
 # hb = header band height on app scenes; the app recording is cropped from y=360 of the source and placed under it.
