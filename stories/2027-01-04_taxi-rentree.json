@@ -1,0 +1,68 @@
+{
+ "audience": "client",
+ "music_seed": 61,
+ "title": "Lundi 8h le bureau t'attend",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Lundi, 8 h.<br><em>Le bureau t'attend.</em>",
+   "icon": "clock",
+   "dur": 3.2,
+   "kicker": "Lundi matin",
+   "note": "Et aucun taxi à l'horizon."
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Tu lèves la main,<br><em>tu attends au bord de la route&nbsp;?</em>",
+   "icon": "car",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "shot": "taxi_ou_allons_nous",
+   "kicker": "Sur CoVo",
+   "title": "Tu entres <em>ta destination</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.25
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "taxi_course_chauffeur_en_route",
+   "kicker": "Ensuite",
+   "title": "Chauffeur trouvé :<br><em>appel ou message</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.25
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "taxi_course_evaluation",
+   "kicker": "À l'arrivée",
+   "title": "Tu <em>notes ta course</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.25
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Le lundi commence<br><em>sans stress.</em>",
+   "icon": "car",
+   "dur": 2.8
+  },
+  {
+   "type": "end",
+   "line1": "Ton taxi du lundi ?",
+   "line2": "Réserve sur CoVo"
+  }
+ ]
+}

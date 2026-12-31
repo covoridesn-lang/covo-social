@@ -1,0 +1,59 @@
+{
+ "audience": "client",
+ "format": "feed",
+ "music_seed": 62,
+ "title": "Ton dossier est resté à la maison",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Ton dossier est resté<br><em>à la maison…</em>",
+   "icon": "box",
+   "dur": 3.4,
+   "kicker": "Réunion à 11 h",
+   "note": "Et tu es déjà au bureau."
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Tu appelles un voisin,<br><em>tu supplies un ami&nbsp;?</em>",
+   "icon": "phone",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "shot": "livraison_moto_formulaire",
+   "kicker": "Sur CoVo",
+   "title": "Tu indiques <em>collecte et destinataire</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.25
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "livraison_suivi_chauffeur",
+   "kicker": "En direct",
+   "title": "Ton livreur est en route :<br><em>tu le suis</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.25
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Le dossier arrive.<br><em>La réunion peut commencer.</em>",
+   "icon": "moto",
+   "dur": 3.0
+  },
+  {
+   "type": "end",
+   "line1": "Un colis à envoyer ?",
+   "line2": "Code MYFIRST",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ]
+}

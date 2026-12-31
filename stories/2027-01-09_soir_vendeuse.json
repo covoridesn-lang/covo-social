@@ -1,0 +1,30 @@
+{
+ "audience": "partner",
+ "music_seed": 76,
+ "title": "Tu vends en ligne et tu livres toi-même",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Tu vends en ligne<br><em>et tu livres toi-même&nbsp;?</em>",
+   "icon": "box",
+   "dur": 3.4,
+   "kicker": "Vendeuses et vendeurs",
+   "note": "Les clientes attendent."
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Toi, tu vends.<br><em>CoVo livre.</em>",
+   "icon": "moto",
+   "dur": 2.8
+  },
+  {
+   "type": "end",
+   "line1": "Vendeur en ligne ?",
+   "line2": "CoVo livre pour toi",
+   "cta": "business.covoride.com",
+   "sub": "Laisse ton numéro, on te rappelle"
+  }
+ ]
+}

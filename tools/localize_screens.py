@@ -86,9 +86,9 @@ def voyage(suffix, a, b, date, hour):
     s.flat((396, 1008, 640, 1062), (700, 1030)); s.text((402, 1035), date, 36)
     s.save("voyage_liste_resultats" + suffix)
 
-voyage("", "Dakar", "Saint-Louis", "31 Déc 2026", "07:30")
-voyage("_kaolack", "Dakar", "Kaolack", "3 Jan 2027", "08:00")
-voyage("_retour", "Kaolack", "Dakar", "3 Jan 2027", "17:30")
+voyage("", "Dakar", "Saint-Louis", "9 Jan 2027", "07:30")
+voyage("_kaolack", "Dakar", "Kaolack", "16 Jan 2027", "08:00")
+voyage("_retour", "Kaolack", "Dakar", "10 Jan 2027", "17:30")
 
 s = S("voyage_sieges_selectionne")
 s.flat((96, 340, 1085, 512), (80, 520)); s.avatar(178, 426, 76, DRIVER); s.text((290, 396), DRIVER, 46, DARK, "Bold")

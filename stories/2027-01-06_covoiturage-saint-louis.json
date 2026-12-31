@@ -1,0 +1,74 @@
+{
+ "audience": "client",
+ "music_seed": 63,
+ "title": "Dakar Saint-Louis ce week-end ?",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Dakar → Saint-Louis<br><em>ce week-end&nbsp;?</em>",
+   "icon": "route",
+   "dur": 3.2,
+   "kicker": "Dis-moi où tu vas",
+   "route": [
+    "Dakar",
+    "Thiès",
+    "Saint-Louis"
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Tu réserves ta place<br><em>avant de partir&nbsp;?</em>",
+   "icon": "clock",
+   "dur": 2.6
+  },
+  {
+   "type": "app",
+   "shot": "voyage_trouver_trajet_2",
+   "kicker": "Sur CoVo",
+   "title": "Tu cherches <em>ton trajet</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.25
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "voyage_liste_resultats",
+   "kicker": "Ensuite",
+   "title": "Tu vois <em>les départs</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.25
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "voyage_sieges_selectionne",
+   "kicker": "Enfin",
+   "title": "Tu choisis <em>ton siège</em>",
+   "dur": 3.2,
+   "pan": [
+    0,
+    0.25
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Ta place est réservée.<br><em>Bon voyage.</em>",
+   "icon": "car",
+   "dur": 2.8
+  },
+  {
+   "type": "end",
+   "line1": "Tu rentres vers quelle ville ?",
+   "line2": "Dis-le en commentaire",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour"
+  }
+ ]
+}

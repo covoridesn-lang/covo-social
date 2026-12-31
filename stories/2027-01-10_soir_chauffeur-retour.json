@@ -1,0 +1,44 @@
+{
+ "audience": "partner",
+ "music_seed": 77,
+ "title": "Dimanche soir tu rentres de Kaolack à vide",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Dimanche soir,<br><em>tu rentres de Kaolack à vide&nbsp;?</em>",
+   "icon": "car",
+   "dur": 3.2,
+   "kicker": "POV · Chauffeur"
+  },
+  {
+   "type": "app",
+   "shot": "chauffeur_creer_voyage_plan_sieges",
+   "kicker": "Avec CoVo Pro",
+   "title": "Tu ouvres <em>tes places</em>",
+   "dur": 3.2,
+   "pan": [
+    0.15,
+    0.4
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "chauffeur_creer_voyage_bagages",
+   "kicker": "Ensuite",
+   "title": "Tu précises <em>les bagages</em>",
+   "dur": 3.2,
+   "pan": [
+    0.3,
+    0.0
+   ]
+  },
+  {
+   "type": "end",
+   "line1": "Chauffeur ?",
+   "line2": "Tag un collègue 👇",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour"
+  }
+ ]
+}

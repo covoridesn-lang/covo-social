@@ -1,0 +1,44 @@
+{
+ "audience": "client",
+ "music_seed": 73,
+ "title": "Tu as oublié le plat de la fête",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Tu as oublié le plat<br><em>de la fête chez toi…</em>",
+   "icon": "box",
+   "dur": 3.2,
+   "kicker": "POV",
+   "note": "Et tout le monde t'attend."
+  },
+  {
+   "type": "app",
+   "shot": "livraison_moto_formulaire",
+   "kicker": "Sur CoVo",
+   "title": "Un livreur peut <em>le récupérer</em>",
+   "dur": 3.2,
+   "pan": [
+    0.2,
+    0.5
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "livraison_suivi_chauffeur",
+   "kicker": "En direct",
+   "title": "Tu <em>suis ton livreur</em>",
+   "dur": 3.2,
+   "pan": [
+    0.1,
+    0.4
+   ]
+  },
+  {
+   "type": "end",
+   "line1": "Oubli de dernière minute ?",
+   "line2": "Code MYFIRST",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "audience": "client",
+ "music_seed": 65,
+ "title": "Anniversaire de ta soeur ce soir",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "L'anniversaire de ta sœur,<br><em>c'est ce soir…</em>",
+   "icon": "box",
+   "dur": 3.4,
+   "kicker": "Vendredi",
+   "note": "Et tu es coincé au travail."
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Le cadeau est à la maison.<br><em>Tu fais quoi&nbsp;?</em>",
+   "icon": "clock",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "shot": "livraison_details",
+   "kicker": "Sur CoVo",
+   "title": "Tu vérifies <em>les détails</em>",
+   "dur": 3.2,
+   "pan": [
+    0.1,
+    0.35
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "livraison_suivi_chauffeur",
+   "kicker": "En direct",
+   "title": "Le livreur apporte le cadeau :<br><em>tu le suis</em>",
+   "dur": 3.2,
+   "pan": [
+    0.35,
+    0.1
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Le cadeau arrive.<br><em>Tu arrives à l'heure.</em>",
+   "icon": "moto",
+   "dur": 3.0
+  },
+  {
+   "type": "end",
+   "line1": "Un cadeau à livrer ?",
+   "line2": "Code MYFIRST",
+   "sub": "Android et iOS · Abonne-toi à @covoride"
+  }
+ ]
+}

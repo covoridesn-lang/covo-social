@@ -1,0 +1,44 @@
+{
+ "audience": "client",
+ "music_seed": 75,
+ "title": "Vendredi soir tu rentres comment",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Vendredi soir.<br><em>Tu rentres comment&nbsp;?</em>",
+   "icon": "car",
+   "dur": 3.0,
+   "kicker": "Vendredi"
+  },
+  {
+   "type": "app",
+   "shot": "taxi_course_chauffeur_en_route",
+   "kicker": "Sur CoVo",
+   "title": "Chauffeur trouvé :<br><em>appel ou message</em>",
+   "dur": 3.2,
+   "pan": [
+    0.2,
+    0.5
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "taxi_course_evaluation",
+   "kicker": "À l'arrivée",
+   "title": "Tu <em>notes ta course</em>",
+   "dur": 3.2,
+   "pan": [
+    0.15,
+    0.4
+   ]
+  },
+  {
+   "type": "end",
+   "line1": "Sortie vendredi ?",
+   "line2": "Dis-moi où 👇",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour"
+  }
+ ]
+}

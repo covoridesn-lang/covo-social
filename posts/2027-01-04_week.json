@@ -1,0 +1,154 @@
+[
+ {
+  "id": "2027-01-04_taxi-rentree",
+  "date": "2027-01-04T10:00:00",
+  "tag": "Taxi",
+  "headline": "Lundi, 8&nbsp;h&nbsp;:<br><em>ton taxi t'attend.</em>",
+  "sub": "Réserve dans l'app, retrouve ton chauffeur.",
+  "visual": {
+   "kind": "list",
+   "items": [
+    "Destination en quelques clics",
+    "Chauffeur trouvé",
+    "Course notée à l'arrivée"
+   ]
+  },
+  "fbig_format": "reel",
+  "hook": "Lundi, 8 h. Le bureau t'attend…",
+  "text": "Lundi, 8 h, le bureau t'attend… et aucun taxi à l'horizon 😩\n\nSur CoVo, tu entres ta destination, ton chauffeur est trouvé, tu peux l'appeler ou lui écrire, et tu notes ta course à l'arrivée. Le prix s'affiche avant de réserver.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Taxi #Dakar #Sénégal\n\nTu vas au travail comment ? 👇\n🔔 Abonne-toi à @covoride pour ne rien rater",
+  "text_fb": "Lundi, 8 h, le bureau t'attend… et aucun taxi à l'horizon 😩\n\nSur CoVo, tu entres ta destination, ton chauffeur est trouvé, tu peux l'appeler ou lui écrire, et tu notes ta course à l'arrivée. Le prix s'affiche avant de réserver.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2027-01-04_taxi-rentree\n\n#COVO #Taxi #Dakar #Sénégal\n\nTu vas au travail comment ? 👇\n👍 Abonne-toi à la page CoVo",
+  "scene": "taxi",
+  "cta": "Télécharge CoVo",
+  "footnote": "Réserve sur<br><b>covoride.com</b>"
+ },
+ {
+  "id": "2027-01-05_livraison-dossier",
+  "date": "2027-01-05T10:00:00",
+  "tag": "Livraison",
+  "headline": "Ton dossier est resté<br><em>à la maison&nbsp;?</em>",
+  "sub": "Un livreur vient le récupérer.",
+  "visual": {
+   "kind": "list",
+   "items": [
+    "Collecte et destinataire",
+    "Livreur en route",
+    "Suivi en direct"
+   ]
+  },
+  "fbig_format": "feed_video",
+  "hook": "Ton dossier est resté à la maison, réunion à 11 h…",
+  "text": "Ton dossier est resté à la maison… et la réunion est à 11 h 📂\n\nSur CoVo, tu indiques la collecte et le destinataire, un livreur vient récupérer, et tu suis son trajet en direct dans l'app.\n\n🎁 1re commande : -10 % avec le code MYFIRST.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Livraison #Dakar #Sénégal\n\nQu'est-ce que tu as déjà oublié ? 👇\n🔔 Abonne-toi à @covoride pour ne rien rater",
+  "text_fb": "Ton dossier est resté à la maison… et la réunion est à 11 h 📂\n\nSur CoVo, tu indiques la collecte et le destinataire, un livreur vient récupérer, et tu suis son trajet en direct dans l'app.\n\n🎁 1re commande : -10 % avec le code MYFIRST.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2027-01-05_livraison-dossier\n\n#COVO #Livraison #Dakar #Sénégal\n\nQu'est-ce que tu as déjà oublié ? 👇\n👍 Abonne-toi à la page CoVo",
+  "scene": "delivery",
+  "cta": "Télécharge CoVo",
+  "footnote": "Livraison sur<br><b>covoride.com</b>"
+ },
+ {
+  "id": "2027-01-06_covoiturage-saint-louis",
+  "date": "2027-01-06T10:00:00",
+  "tag": "Covoiturage",
+  "headline": "Dakar → Saint-Louis<br><em>ta place t'attend.</em>",
+  "sub": "Choisis ton trajet et réserve depuis l'app.",
+  "visual": {
+   "kind": "route",
+   "from": "Dakar",
+   "to": "Saint-Louis"
+  },
+  "fbig_format": "image",
+  "hook": "Dakar → Saint-Louis ce week-end ?",
+  "text": "Saint-Louis ce week-end ? 🚗\n\nSur CoVo, tu cherches ton trajet, tu vois les départs, tu choisis ton siège et tu réserves ta place depuis l'app.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Covoiturage #SaintLouis #Sénégal\n\nTu pars vers quelle ville ? 👇\n🔔 Abonne-toi à @covoride pour ne rien rater",
+  "text_fb": "Saint-Louis ce week-end ? 🚗\n\nSur CoVo, tu cherches ton trajet, tu vois les départs, tu choisis ton siège et tu réserves ta place depuis l'app.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2027-01-06_covoiturage-saint-louis\n\n#COVO #Covoiturage #SaintLouis #Sénégal\n\nTu pars vers quelle ville ? 👇\n👍 Abonne-toi à la page CoVo",
+  "scene": "map",
+  "cta": "Télécharge CoVo",
+  "footnote": "Réserve sur<br><b>covoride.com</b>",
+  "size": "square"
+ },
+ {
+  "id": "2027-01-07_chauffeurs-trajet",
+  "date": "2027-01-07T10:00:00",
+  "tag": "Chauffeurs",
+  "headline": "Ton prochain voyage&nbsp;?<br><em>Ouvre tes places.</em>",
+  "sub": "Rejoins CoVo Pro.",
+  "visual": {
+   "kind": "list",
+   "items": [
+    "Indique ton trajet",
+    "Précise les bagages",
+    "Suis tes réservations"
+   ]
+  },
+  "fbig_format": "carousel",
+  "hook": "Chauffeur : ton prochain voyage, tu le remplis comment ?",
+  "text": "Chauffeur, ton prochain voyage, tu le remplis comment ? 🚗\n\nAvec CoVo Pro, tu indiques ton trajet, tu précises les bagages et tu ouvres tes places dans l'app. Aucun solde initial n'est demandé pour recevoir des courses.\n\n👉 Inscris-toi sur CoVo Pro, lien dans la bio (partners.covoride.com)\n\n#COVO #Chauffeur #Voyage #Sénégal\n\nTu fais quel trajet le plus souvent ? 👇\n🔔 Abonne-toi à @covoride pour ne rien rater",
+  "text_fb": "Chauffeur, ton prochain voyage, tu le remplis comment ? 🚗\n\nAvec CoVo Pro, tu indiques ton trajet, tu précises les bagages et tu ouvres tes places dans l'app. Aucun solde initial n'est demandé pour recevoir des courses.\n\n👉 Télécharge CoVo Pro et inscris-toi : https://partners.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2027-01-07_chauffeurs-trajet\n\n#COVO #Chauffeur #Voyage #Sénégal\n\nTu fais quel trajet le plus souvent ? 👇\n👍 Abonne-toi à la page CoVo",
+  "scene": "driver",
+  "cta": "Rejoins CoVo Pro",
+  "footnote": "Inscris-toi sur<br><b>partners.covoride.com</b>"
+ },
+ {
+  "id": "2027-01-08_livraison-anniversaire",
+  "date": "2027-01-08T10:00:00",
+  "tag": "Livraison",
+  "headline": "Un cadeau à livrer&nbsp;?<br><em>Un livreur vient.</em>",
+  "sub": "Tu commandes, tu suis ton livreur.",
+  "visual": {
+   "kind": "list",
+   "items": [
+    "Collecte et destinataire",
+    "Livreur en route",
+    "Suivi en direct"
+   ]
+  },
+  "fbig_format": "square_video",
+  "hook": "L'anniversaire de ta sœur, c'est ce soir…",
+  "text": "L'anniversaire de ta sœur, c'est ce soir… et le cadeau est resté à la maison 🎁\n\nSur CoVo, tu vérifies les détails, un livreur vient récupérer le cadeau et tu suis son trajet dans l'app.\n\n🎁 1re commande : -10 % avec le code MYFIRST.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Livraison #Dakar #Sénégal\n\nTu offres quoi en ce moment ? 👇\n🔔 Abonne-toi à @covoride pour ne rien rater",
+  "text_fb": "L'anniversaire de ta sœur, c'est ce soir… et le cadeau est resté à la maison 🎁\n\nSur CoVo, tu vérifies les détails, un livreur vient récupérer le cadeau et tu suis son trajet dans l'app.\n\n🎁 1re commande : -10 % avec le code MYFIRST.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2027-01-08_livraison-anniversaire\n\n#COVO #Livraison #Dakar #Sénégal\n\nTu offres quoi en ce moment ? 👇\n👍 Abonne-toi à la page CoVo",
+  "scene": "gift",
+  "cta": "Télécharge CoVo",
+  "footnote": "Livraison sur<br><b>covoride.com</b>"
+ },
+ {
+  "id": "2027-01-09_covoiturage-kaolack-weekend",
+  "date": "2027-01-09T10:00:00",
+  "tag": "Covoiturage",
+  "headline": "Week-end à Kaolack&nbsp;?<br><em>Réserve ta place.</em>",
+  "sub": "Trajet, départs, siège : tout dans l'app.",
+  "visual": {
+   "kind": "list",
+   "items": [
+    "Trouve ton trajet",
+    "Vois les départs",
+    "Choisis ton siège"
+   ]
+  },
+  "fbig_format": "reel",
+  "hook": "Week-end à Kaolack chez la famille ?",
+  "text": "Week-end à Kaolack chez la famille ? 🚗\n\nSur CoVo, tu cherches Dakar → Kaolack, tu vois les départs, tu choisis ton siège et tu réserves.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Covoiturage #Kaolack #Sénégal\n\nTu rends visite à qui ce week-end ? 👇\n🔔 Abonne-toi à @covoride pour ne rien rater",
+  "text_fb": "Week-end à Kaolack chez la famille ? 🚗\n\nSur CoVo, tu cherches Dakar → Kaolack, tu vois les départs, tu choisis ton siège et tu réserves.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2027-01-09_covoiturage-kaolack-weekend\n\n#COVO #Covoiturage #Kaolack #Sénégal\n\nTu rends visite à qui ce week-end ? 👇\n👍 Abonne-toi à la page CoVo",
+  "scene": "map",
+  "cta": "Télécharge CoVo",
+  "footnote": "Réserve sur<br><b>covoride.com</b>"
+ },
+ {
+  "id": "2027-01-10_taxi-dimanche",
+  "date": "2027-01-10T10:00:00",
+  "tag": "Taxi",
+  "headline": "Dimanche soir&nbsp;:<br><em>rentre tranquille.</em>",
+  "sub": "Réserve ton taxi dans l'app.",
+  "visual": {
+   "kind": "list",
+   "items": [
+    "Destination en quelques clics",
+    "Chauffeur trouvé",
+    "Appel ou message"
+   ]
+  },
+  "fbig_format": "image",
+  "hook": "Dimanche soir, tu rentres comment ?",
+  "text": "Dimanche soir, le week-end est fini… tu rentres comment ? 🌙\n\nSur CoVo, tu entres ta destination, ton chauffeur est trouvé et tu peux l'appeler ou lui écrire. Le prix s'affiche avant de réserver.\n\n📲 Télécharge CoVo, lien dans la bio (www.covoride.com)\n\n#COVO #Taxi #Dakar #Sénégal\n\nTon dimanche soir, c'est comment ? 👇\n🔔 Abonne-toi à @covoride pour ne rien rater",
+  "text_fb": "Dimanche soir, le week-end est fini… tu rentres comment ? 🌙\n\nSur CoVo, tu entres ta destination, ton chauffeur est trouvé et tu peux l'appeler ou lui écrire. Le prix s'affiche avant de réserver.\n\n📲 Télécharge CoVo : https://www.covoride.com/?utm_source=facebook&utm_medium=organic&utm_campaign=2027-01-10_taxi-dimanche\n\n#COVO #Taxi #Dakar #Sénégal\n\nTon dimanche soir, c'est comment ? 👇\n👍 Abonne-toi à la page CoVo",
+  "scene": "taxi",
+  "cta": "Télécharge CoVo",
+  "footnote": "Réserve sur<br><b>covoride.com</b>"
+ }
+]

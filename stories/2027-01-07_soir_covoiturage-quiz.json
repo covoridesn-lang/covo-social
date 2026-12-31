@@ -1,0 +1,51 @@
+{
+ "audience": "client",
+ "music_seed": 74,
+ "title": "Dakar Thiès Saint-Louis Kaolack ta ville",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Dakar, Thiès,<br><em>Saint-Louis, Kaolack&nbsp;?</em>",
+   "icon": "check",
+   "dur": 3.6,
+   "kicker": "Quiz",
+   "checks": [
+    "Dakar",
+    "Thiès",
+    "Saint-Louis",
+    "Kaolack"
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Ta ville,<br><em>c'est laquelle&nbsp;?</em>",
+   "icon": "route",
+   "dur": 2.6,
+   "route": [
+    "Dakar",
+    "Thiès",
+    "Saint-Louis"
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "voyage_trouver_trajet_2",
+   "kicker": "Sur CoVo",
+   "title": "Tu cherches <em>ton trajet</em>",
+   "dur": 3.2,
+   "pan": [
+    0.3,
+    0.6
+   ]
+  },
+  {
+   "type": "end",
+   "line1": "Ta ville ?",
+   "line2": "Réponds en commentaire",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour"
+  }
+ ]
+}

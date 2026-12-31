@@ -1,0 +1,59 @@
+{
+ "audience": "client",
+ "music_seed": 67,
+ "title": "Dimanche soir tu rentres comment",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Dimanche soir.<br><em>Le week-end est fini.</em>",
+   "icon": "clock",
+   "dur": 3.2,
+   "kicker": "Dimanche",
+   "note": "Demain, le travail reprend."
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Tu rentres comment<br><em>chez toi ce soir&nbsp;?</em>",
+   "icon": "car",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "shot": "taxi_ou_allons_nous",
+   "kicker": "Sur CoVo",
+   "title": "Tu entres <em>ta destination</em>",
+   "dur": 3.2,
+   "pan": [
+    0.1,
+    0.35
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "taxi_course_chauffeur_en_route",
+   "kicker": "Ensuite",
+   "title": "Ton chauffeur est trouvé :<br><em>tu le contactes</em>",
+   "dur": 3.2,
+   "pan": [
+    0.3,
+    0.05
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Rentre tranquille.<br><em>Le lundi attendra.</em>",
+   "icon": "car",
+   "dur": 2.8
+  },
+  {
+   "type": "end",
+   "line1": "Un taxi ce soir ?",
+   "line2": "Réserve sur CoVo",
+   "cta": "Abonne-toi à @covoride",
+   "sub": "Nouvelles vidéos chaque jour"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "audience": "partner",
+ "music_seed": 64,
+ "title": "Chauffeur ton prochain trajet",
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Chauffeur :<br><em>ton prochain trajet Dakar–Thiès ?</em>",
+   "icon": "car",
+   "dur": 3.2,
+   "kicker": "CoVo Pro",
+   "note": "Tes places, tu les remplis."
+  },
+  {
+   "type": "app",
+   "shot": "chauffeur_creer_voyage_itineraire",
+   "kicker": "Avec CoVo Pro",
+   "title": "Tu indiques <em>ton trajet</em>",
+   "dur": 3.2,
+   "pan": [
+    0.05,
+    0.3
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "chauffeur_creer_voyage_bagages",
+   "kicker": "Ensuite",
+   "title": "Tu précises <em>les bagages</em>",
+   "dur": 3.2,
+   "pan": [
+    0.05,
+    0.3
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Aucun solde initial<br><em>pour recevoir des courses.</em>",
+   "icon": "toggle",
+   "dur": 3.0
+  },
+  {
+   "type": "end",
+   "line1": "Chauffeur ?",
+   "line2": "Rejoins CoVo Pro"
+  }
+ ]
+}

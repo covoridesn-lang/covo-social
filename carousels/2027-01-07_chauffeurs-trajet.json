@@ -1,0 +1,60 @@
+{
+ "audience": "partner",
+ "slides": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "title": "Chauffeur : ton prochain voyage,<br><em>tu le remplis comment&nbsp;?</em>",
+   "icon": "car",
+   "kicker": "Chauffeurs",
+   "note": "Glisse pour voir comment ça marche →"
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Ton trajet,<br><em>en 3 étapes.</em>",
+   "kicker": "CoVo Pro",
+   "checks": [
+    "Indique ton trajet",
+    "Précise les bagages",
+    "Suis tes réservations"
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "chauffeur_creer_voyage_itineraire",
+   "kicker": "Dans CoVo Pro",
+   "title": "Tu indiques <em>ton trajet</em>",
+   "pan": [
+    0.05,
+    0.3
+   ]
+  },
+  {
+   "type": "app",
+   "shot": "chauffeur_creer_voyage_bagages",
+   "kicker": "Ensuite",
+   "title": "Tu précises <em>les bagages</em>",
+   "pan": [
+    0.05,
+    0.3
+   ]
+  },
+  {
+   "type": "text",
+   "bg": "brand",
+   "title": "Rejoins CoVo Pro,<br><em>sans solde initial.</em>",
+   "kicker": "CoVo Pro",
+   "checks": [
+    "Tu indiques tes trajets",
+    "Aucun solde initial",
+    "Tu ouvres tes places"
+   ]
+  },
+  {
+   "type": "end",
+   "line1": "Chauffeur ?",
+   "line2": "Rejoins CoVo Pro"
+  }
+ ]
+}
